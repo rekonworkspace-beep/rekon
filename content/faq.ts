@@ -55,7 +55,7 @@ export const faq: FaqItem[] = [
   {
     slug: "agreement-length",
     question: "How long is the agreement?",
-    answer: `Team agreements at Rekon Workspace typically run from 12 to 36 months, and larger or growing teams can ask for flexible terms. We put the length, notice period and price in writing before you commit. ${facts.agreementConfirm}`,
+    answer: `Team agreements at Rekon Workspace typically run from 12 to 36 months, and larger or growing teams can ask for flexible terms. We put the length, notice period and price in writing before you commit, so there is nothing to guess later. If your plans may change during the term, tell us early. ${facts.agreementConfirm}`,
     confirm: ["term"],
     pages: ["home"],
   },
@@ -69,7 +69,7 @@ export const faq: FaqItem[] = [
   {
     slug: "where-is-rekon-workspace",
     question: "Where is Rekon Workspace and how do I get there?",
-    answer: `Rekon Workspace is at ${facts.address}, in HSR Layout 5th Sector, opposite the Outer Ring Road. It is close to Silk Board, Agara and Koramangala, which suits teams whose people live nearby. ${confirm("address, parking and travel times")}`,
+    answer: `Rekon Workspace is at ${facts.address}, in HSR Layout 5th Sector, opposite the Outer Ring Road. It is close to Silk Board, Agara and Koramangala, which suits teams whose people live nearby. Message us on WhatsApp if you would like directions. ${confirm("address, parking and travel times")}`,
     confirm: ["address", "address, parking and travel times"],
     pages: ["home"],
   },

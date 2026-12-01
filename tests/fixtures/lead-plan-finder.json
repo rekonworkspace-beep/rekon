@@ -1,0 +1,14 @@
+{
+  "source": "plan_finder",
+  "pageUrl": "https://rekonworkspace.com/?utm_source=google&utm_medium=cpc&utm_campaign=hsr",
+  "whatsapp": "98765 43210",
+  "teamSize": "50 to 100 seats",
+  "tourDate": "2026-12-15",
+  "consent": true,
+  "consentVersion": "2026-12-01",
+  "consentText": "We will use your number only to arrange your tour.",
+  "utm": { "utm_source": "google", "utm_medium": "cpc", "utm_campaign": "hsr", "gclid": "test123" },
+  "referrer": "https://www.google.com/",
+  "website": "",
+  "startedAt": 1
+}
