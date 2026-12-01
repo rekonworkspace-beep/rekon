@@ -228,8 +228,8 @@ mark.confirm { background: #fff3b0; color: #3b2f00; padding: 0 3px; outline: 1px
 .why-item .h1 { padding-bottom: 12px; }
 
 /* Plans */
-.plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
-.plan { padding: 44px 36px; display: flex; flex-direction: column; gap: 16px; }
+.plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px; }
+.plan { padding: 44px clamp(20px, 6vw, 36px); display: flex; flex-direction: column; gap: 16px; }
 .plan.dark { background: var(--navy); --text: var(--mist); --head: var(--white); --label: var(--marigold); color: var(--text); }
 .plan.light { background: var(--sand); --text: var(--slate); --head: var(--navy); --label: var(--teal); color: var(--text); }
 .plan .price { font: 700 40px/48px var(--font-head); letter-spacing: -0.03em; color: var(--head); padding-top: 8px; }

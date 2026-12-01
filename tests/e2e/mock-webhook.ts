@@ -1,12 +1,10 @@
 // A tiny stand in for the Make webhook. Records every POST and can be told to fail.
 import http from "node:http";
 
-export const received: Record<string, unknown>[] = [];
+const received: Record<string, unknown>[] = [];
 let failing = false;
 
 export default async function setup() {
-  let resolve!: () => void, reject!: (e: Error) => void;
-  const ready = new Promise<void>((a, b) => { resolve = a; reject = b; });
   const server = http.createServer((req, res) => {
     const chunks: Buffer[] = [];
     req.on("data", (c) => chunks.push(c));
@@ -22,11 +20,13 @@ export default async function setup() {
         res.end("ok");
         return;
       }
-      res.statusCode = 404; res.end();
+      res.statusCode = 404;
+      res.end();
     });
-    server.listen(4010, "127.0.0.1", () => resolve());
-    server.on("error", reject);
   });
-  await ready;
+  await new Promise<void>((resolve, reject) => {
+    server.on("error", reject);
+    server.listen(4010, "127.0.0.1", () => resolve());
+  });
   return async () => { server.close(); };
 }

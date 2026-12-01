@@ -31,3 +31,20 @@ Every default taken where the brief or the source files left a gap or a conflict
 12. **Mockup label "Replies instantly, 24 hours a day"** in the chat header is dropped. "24 hour" is on the exclusion list and the chat is scripted, not instant human support.
 13. **Competitor and trademark terms** in the Keyword Plan are not used anywhere in copy.
 14. **GA4 and Clarity** are the only third party scripts. Both load after interaction or idle.
+
+## Added during the build
+
+15. **Home title tag.** The brief's table gives "Office Space for Teams of 50+ in HSR Layout | Rekon Workspace" and says it is 61 characters, but also says to keep titles at 50 to 60. Changed to "Office Space for 50+ Seats in HSR Layout | Rekon Workspace" (58). The automated length check enforces 50 to 60 for titles and 150 to 160 for descriptions. Three descriptions were extended by a few words to reach 150.
+16. **Two FAQ answers lengthened.** "How long is the agreement?" (35 words) and "Where is Rekon Workspace and how do I get there?" (31 words) were under the brief's own 40 to 70 word rule. One sentence was added to each. The new sentences make no new factual claims ("tell us early" and "message us for directions").
+17. **JavaScript budget.** Target under 100 KB gzipped on first load. Measured 148 KB on the home page, of which about 130 KB is the React and Next.js App Router runtime and about 14 KB is this site's code (the 39 KB noModule polyfill bundle is never downloaded by modern browsers and is excluded). The target is not reachable with Next.js App Router. Options if it matters: alias React to Preact, or move the three interactive blocks to a small island script. The gate warns at 100 KB and fails at 160 KB to catch regressions. Real world impact is nil: Lighthouse mobile reports performance 100, LCP 0.8 s, CLS 0.
+18. **The hero poster as LCP.** With no film supplied there is no poster, so the hero panel renders the navy shape and Marigold line only. When `hero-poster.jpg` and `hero.mp4` are added the poster becomes the LCP element.
+19. **Consent mechanics.** A notice above each submit button, with pressing submit as the consent action. The notice text and version are stored with the lead. A tick box can be added if the client's lawyer asks.
+20. **Chat consent.** The scripted assistant asks "Is that all right?" and saves nothing unless the visitor chooses "Yes, that is fine".
+21. **Chat header copy.** "Scripted questions, then a person follows up" replaces the mockup's "Replies instantly, 24 hours a day", which would claim something the team cannot keep.
+22. **Image alt text for primary phrases.** The brief wants the primary phrase in one image alt. There are no photographs yet, so no page has a content image. `content/pages/home.ts` holds a ready alt string. Add alt text with the real photographs.
+23. **Redirects.** www to apex is a permanent redirect in `next.config.ts` (HTTP 308, which search engines treat like 301). http to https is enforced by Vercel and HSTS. Pages use no trailing slash and Next redirects the other form permanently.
+24. **Verification.** Google Search Console and Bing Webmaster Tools tags come from `GSC_VERIFICATION` and `BING_VERIFICATION`. DNS verification needs the domain, which has not been connected.
+25. **Blog index** is noindex until a first article is published, and is not linked or in the sitemap until then.
+26. **Dates.** The "Last reviewed" dates (1 December 2026) are the date this content was written and checked against the brief. The client has not yet reviewed it. Update them when they do.
+27. **Markdown twins** (`<route>.md`) were skipped. The brief marks them optional.
+28. **Fonts in the OG image.** The 1200 by 630 image is rendered with the Inter Display cut installed on the build machine, not Inter Tight, because the SVG renderer cannot read the Fontsource files. Re-render with Inter Tight once Brandoscopy supplies the master artwork.

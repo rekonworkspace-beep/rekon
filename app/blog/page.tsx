@@ -2,11 +2,15 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { formatDateLong } from "@/content/site";
-import { getAllPosts } from "@/lib/blog";
+import { getAllPosts, publishedPosts } from "@/lib/blog";
 import { pageGraph } from "@/lib/schema";
 import { buildMetadata, pages } from "@/lib/seo";
 
-export const metadata = buildMetadata("blog");
+// The index stays out of search until a first article is published.
+export const metadata = {
+  ...buildMetadata("blog"),
+  ...(publishedPosts().length === 0 ? { robots: { index: false, follow: false } } : {}),
+};
 
 export default function BlogIndex() {
   const posts = getAllPosts();
