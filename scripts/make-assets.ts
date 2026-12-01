@@ -65,6 +65,9 @@ async function main() {
     .png()
     .toFile(out("og/rekon-og.png"));
   void logoH;
+  // IndexNow key file at the site root, only when a key is configured
+  const key = process.env.INDEXNOW_KEY;
+  if (key && /^[a-zA-Z0-9-]{8,128}$/.test(key)) fs.writeFileSync(out(`${key}.txt`), key);
   console.log("make-assets: done");
 }
 
