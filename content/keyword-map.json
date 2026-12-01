@@ -1,0 +1,999 @@
+{
+ "generatedFrom": "Rekon_Workspace_Keyword_Plan.xlsx, Target Keywords sheet",
+ "keywords": [
+  {
+   "keyword": "reckon space",
+   "category": "Branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "home"
+  },
+  {
+   "keyword": "reckon workspace",
+   "category": "Branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "home"
+  },
+  {
+   "keyword": "recon workspace",
+   "category": "Branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "home"
+  },
+  {
+   "keyword": "rekon",
+   "category": "Branded",
+   "priority": "P1",
+   "volume": 64,
+   "page": "home"
+  },
+  {
+   "keyword": "rekon workspace",
+   "category": "Branded",
+   "priority": "P1",
+   "volume": 19,
+   "page": "home"
+  },
+  {
+   "keyword": "rekon work space",
+   "category": "Branded",
+   "priority": "P1",
+   "volume": 221,
+   "page": "home"
+  },
+  {
+   "keyword": "rekon work space bengaluru",
+   "category": "Branded",
+   "priority": "P1",
+   "volume": 24,
+   "page": "home"
+  },
+  {
+   "keyword": "rekon workspace hsr layout",
+   "category": "Branded",
+   "priority": "P1",
+   "volume": null,
+   "page": "home"
+  },
+  {
+   "keyword": "rekon workspace pricing",
+   "category": "Branded",
+   "priority": "P1",
+   "volume": null,
+   "page": "home"
+  },
+  {
+   "keyword": "rekon workspace reviews",
+   "category": "Branded",
+   "priority": "P1",
+   "volume": null,
+   "page": "home"
+  },
+  {
+   "keyword": "workspace bangalore",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 1300,
+   "page": "home"
+  },
+  {
+   "keyword": "co-working space",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "home"
+  },
+  {
+   "keyword": "coworking space",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 81,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 390,
+   "page": "home"
+  },
+  {
+   "keyword": "coworks bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 390,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking koramangala",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 20,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "coworks bellandur",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:bellandur"
+  },
+  {
+   "keyword": "coworks koramangala",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "coworking space near me",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 49500,
+   "page": "gbp"
+  },
+  {
+   "keyword": "coworking space in bangalore",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 4400,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking space bangalore",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 3600,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking space in jayanagar",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 1600,
+   "page": "phase2:jayanagar"
+  },
+  {
+   "keyword": "coworking spaces near me",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 1000,
+   "page": "gbp"
+  },
+  {
+   "keyword": "coworking space in koramangala",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 390,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "koramangala coworking space",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 210,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "hsr coworking space",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 50,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "near me coworking space",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 50,
+   "page": "gbp"
+  },
+  {
+   "keyword": "coworking in hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 40,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "workspace in hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 30,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "coworking in hsr",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 20,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "coworking hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 10,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "managed space in hsr",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "nearby co working space",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "gbp"
+  },
+  {
+   "keyword": "office space for rent",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "home"
+  },
+  {
+   "keyword": "office space hsr",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "office space hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "coworking space bengaluru",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 480,
+   "page": "home"
+  },
+  {
+   "keyword": "cowork in bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 390,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking in bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 390,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking office space",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 390,
+   "page": "home"
+  },
+  {
+   "keyword": "shared office space bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 110,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking space in marathahalli",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 70,
+   "page": "phase2:marathahalli"
+  },
+  {
+   "keyword": "coworking space bangalore price",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 50,
+   "page": "pricing"
+  },
+  {
+   "keyword": "coworking space in bellandur",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 50,
+   "page": "phase2:bellandur"
+  },
+  {
+   "keyword": "coworking space bellandur",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 40,
+   "page": "phase2:bellandur"
+  },
+  {
+   "keyword": "coworking space marathahalli",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 40,
+   "page": "phase2:marathahalli"
+  },
+  {
+   "keyword": "coworking in koramangala",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 30,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "workspace in koramangala",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 30,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "co works koramangala",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "coworking space bangalore koramangala",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "coworking space near koramangala",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "coworking space near marathahalli",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:marathahalli"
+  },
+  {
+   "keyword": "enterprise office space bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "home"
+  },
+  {
+   "keyword": "managed office space bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking companies in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 40,
+   "page": "home"
+  },
+  {
+   "keyword": "shared workspace bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 30,
+   "page": "home"
+  },
+  {
+   "keyword": "shared office in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 20,
+   "page": "home"
+  },
+  {
+   "keyword": "bangalore coworking hub",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "home"
+  },
+  {
+   "keyword": "bengaluru coworking space",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking hub bengaluru",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking office in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking space cost bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "pricing"
+  },
+  {
+   "keyword": "coworking space price bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "pricing"
+  },
+  {
+   "keyword": "coworks in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "home"
+  },
+  {
+   "keyword": "serviced office space bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "home"
+  },
+  {
+   "keyword": "bangalore best coworking space",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 0,
+   "page": "blog:choose-managed-office-space-50-200-seats"
+  },
+  {
+   "keyword": "bangalore coworking space pricing",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 0,
+   "page": "pricing"
+  },
+  {
+   "keyword": "shared office space in jayanagar bangalore",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 1300,
+   "page": "phase2:jayanagar"
+  },
+  {
+   "keyword": "coworking space in hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 720,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "best coworking spaces near me",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 320,
+   "page": "gbp"
+  },
+  {
+   "keyword": "co working space in jp nagar",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 260,
+   "page": "phase2:jp-nagar"
+  },
+  {
+   "keyword": "coworking office space near me",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 210,
+   "page": "gbp"
+  },
+  {
+   "keyword": "co working space in hsr",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 140,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "co working space in hsr layout bangalore",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 20,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "coworking space bangalore hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 20,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "co working space in bangalore near me",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 10,
+   "page": "gbp"
+  },
+  {
+   "keyword": "shared office space in hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 10,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "co working office space for rent in outer ring road",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "fully functional office for rent",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "home"
+  },
+  {
+   "keyword": "hsr layout office space rent",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "office for rent near me",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "gbp"
+  },
+  {
+   "keyword": "office space for lease bangalore",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "home"
+  },
+  {
+   "keyword": "office space for lease near me",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "gbp"
+  },
+  {
+   "keyword": "office space for rent bangalore",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "home"
+  },
+  {
+   "keyword": "office space for rent in hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "office space for rent in hsr layout bangalore",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "office space for rent near me",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "gbp"
+  },
+  {
+   "keyword": "office space in hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": 23,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "office space near iti layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "office space on outer ring road for rent",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "office space rent in hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "office spaces for rent near me",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "gbp"
+  },
+  {
+   "keyword": "office spaces in hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "private office space for rent",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "home"
+  },
+  {
+   "keyword": "private office space for rent near hsr",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "ready to move in office space",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "home"
+  },
+  {
+   "keyword": "ready to move office space in hsr layout",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "rent entire office in hsr",
+   "category": "Non branded",
+   "priority": "P1",
+   "volume": "<15",
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "co working space in bengaluru",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 590,
+   "page": "home"
+  },
+  {
+   "keyword": "best coworking spaces in bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 480,
+   "page": "blog:choose-managed-office-space-50-200-seats"
+  },
+  {
+   "keyword": "shared office space in electronic city bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 170,
+   "page": "phase2:electronic-city"
+  },
+  {
+   "keyword": "coworking space in bangalore koramangala",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 70,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "coworking space in btm layout",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 70,
+   "page": "phase2:btm"
+  },
+  {
+   "keyword": "co working space in jayanagar bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 50,
+   "page": "phase2:jayanagar"
+  },
+  {
+   "keyword": "coworking space for rent in bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 50,
+   "page": "home"
+  },
+  {
+   "keyword": "best coworking space in koramangala",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "blog:choose-managed-office-space-50-200-seats"
+  },
+  {
+   "keyword": "co work space in koramangala",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "co working space in bangalore jp nagar",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:jp-nagar"
+  },
+  {
+   "keyword": "co working space in btm",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:btm"
+  },
+  {
+   "keyword": "coworking space in electronic city bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:electronic-city"
+  },
+  {
+   "keyword": "coworking space in jp nagar bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:jp-nagar"
+  },
+  {
+   "keyword": "coworking space jp nagar 7th phase",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:jp-nagar"
+  },
+  {
+   "keyword": "shared office space in koramangala",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 10,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "built to suit office space bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking office spaces in kormangala bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": 0,
+   "page": "phase2:koramangala"
+  },
+  {
+   "keyword": "coworking space outer ring road bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "dedicated office space for teams bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "home"
+  },
+  {
+   "keyword": "fully furnished office space hsr layout",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "managed office space hsr layout",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "managed office space outer ring road",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "office space for 100 employees bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "home"
+  },
+  {
+   "keyword": "office space for 100 seats bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "home"
+  },
+  {
+   "keyword": "office space for startups hsr layout",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "office space near silk board",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "plug and play office space bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "home"
+  },
+  {
+   "keyword": "plug and play office space hsr layout",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "private office space for 50 seats bangalore",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "home"
+  },
+  {
+   "keyword": "ready to move office space outer ring road",
+   "category": "Non branded",
+   "priority": "P2",
+   "volume": null,
+   "page": "office-space-hsr-layout"
+  },
+  {
+   "keyword": "coworking office space in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 30,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking space companies in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 20,
+   "page": "home"
+  },
+  {
+   "keyword": "coworking space price in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 20,
+   "page": "pricing"
+  },
+  {
+   "keyword": "top coworking spaces in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 20,
+   "page": "blog:choose-managed-office-space-50-200-seats"
+  },
+  {
+   "keyword": "co working office space in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "home"
+  },
+  {
+   "keyword": "co working places in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "home"
+  },
+  {
+   "keyword": "co working space in bangalore price",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "pricing"
+  },
+  {
+   "keyword": "coworking space near bengaluru karnataka",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "home"
+  },
+  {
+   "keyword": "shared office space for rent in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "home"
+  },
+  {
+   "keyword": "shared office space in bangalore for rent",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "home"
+  },
+  {
+   "keyword": "top 10 coworking spaces in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 10,
+   "page": "blog:choose-managed-office-space-50-200-seats"
+  },
+  {
+   "keyword": "compare coworking spaces prices bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 0,
+   "page": "pricing"
+  },
+  {
+   "keyword": "coworking space in bangalore price",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 0,
+   "page": "pricing"
+  },
+  {
+   "keyword": "coworking space prices in bangalore",
+   "category": "Non branded",
+   "priority": "P3",
+   "volume": 0,
+   "page": "pricing"
+  }
+ ]
+}
