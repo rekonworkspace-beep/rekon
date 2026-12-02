@@ -1,7 +1,6 @@
+import { confirm } from "../confirm";
 import { facts } from "../facts";
 import { site } from "../site";
-
-const seatLine = site.totalSeats ? ` Room for ${site.totalSeats} seats.` : "";
 
 export const home = {
   eyebrow: `Managed office space for teams of ${site.minSeats}+ · ${facts.areaShort}`,
@@ -19,26 +18,20 @@ export const home = {
   },
 
   why: {
-    eyebrow: "01 · Why Rekon",
-    heading: "Everything your team needs, under one roof.",
+    eyebrow: "What sets us apart",
+    heading: "Everything a growing team needs, taken care of",
     items: [
-      {
-        title: "One address",
-        body: `Your whole team works in one place in HSR Layout, close to where your people live.${seatLine}`,
-      },
-      {
-        title: "One cost",
-        body: "A predictable monthly price, with internet, meeting rooms and housekeeping stated up front.",
-      },
-      {
-        title: "One team",
-        body: "A front desk and support team that runs the space and knows you by name.",
-      },
+      { icon: "wifi", title: "Reliable internet", body: "Internet is included in your monthly price." },
+      { icon: "rooms", title: "Meeting rooms", body: "Meeting rooms are included in your monthly price." },
+      { icon: "shield", title: "Security and access", body: confirm("access control and CCTV") },
+      { icon: "team", title: "A team that runs the space", body: "Front desk, housekeeping and support, so yours can focus." },
+      { icon: "calendar", title: "A predictable monthly cost", body: "One clear price, with inclusions stated up front." },
+      { icon: "pin", title: "Close to home", body: "In HSR Layout, a shorter commute for the people who make your team." },
     ],
   },
 
   plans: {
-    eyebrow: "02 · Plans",
+    eyebrow: "Plans",
     heading: "Find the right space for your team.",
     trial: {
       eyebrow: "Team trial",
@@ -55,7 +48,7 @@ export const home = {
   },
 
   contact: {
-    eyebrow: "04 · Get in touch",
+    eyebrow: "Get in touch",
     heading: "Reach us the way that suits you",
     intro: "Chat with our assistant, message us on WhatsApp or leave your details. A person replies the same day with tour times.",
     chat: { title: "Rekon assistant", subtitle: "Scripted questions, then a person follows up" },

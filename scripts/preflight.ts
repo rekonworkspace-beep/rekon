@@ -19,6 +19,7 @@ const PATTERNS: { name: string; re: RegExp }[] = [
   { name: "REEL", re: /\bREEL\b/g },
   { name: "MAP", re: /\bMAP\b/g },
   { name: "QR", re: /\bQR\b/g },
+  { name: "QUOTE", re: /\bQUOTE\b/g },
 ];
 
 function walk(dir: string, exts: RegExp, out: string[] = []): string[] {

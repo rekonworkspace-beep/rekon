@@ -1,6 +1,6 @@
 import { isProd } from "@/content/site";
 
-export type AssetKind = "photo" | "map" | "qr" | "video" | "post";
+export type AssetKind = "photo" | "map" | "qr" | "video" | "post" | "quote";
 
 /** Labelled box for media the client has not supplied yet. Renders nothing in production. */
 export function AssetSlot({

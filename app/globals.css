@@ -329,3 +329,21 @@ mark.confirm { background: #fff3b0; color: #3b2f00; padding: 0 3px; outline: 1px
   .enter.d1 { animation-delay: 60ms; }
   .enter.d2 { animation-delay: 120ms; }
 }
+
+/* Testimonial band and "What sets us apart" */
+.proof { position: relative; overflow: hidden; padding-block: 72px; min-height: 285px; display: flex; align-items: center; }
+.proof .wrap { position: relative; }
+.proof-roof { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.proof-line { position: absolute; left: 17%; bottom: 0; width: 130%; height: 4px; background: var(--marigold); transform-origin: left bottom; transform: rotate(-30deg); pointer-events: none; }
+.proof-fig { max-width: 560px; margin: 0; display: flex; flex-direction: column; gap: 16px; }
+.quote { margin: 0; font: 700 26px/32px var(--font-head); letter-spacing: -0.02em; color: #fff; }
+.proof-cap { font: 500 14px/20px var(--font-body); color: var(--mist); }
+.proof .asset-slot { max-width: 560px; }
+@media (min-width: 768px) { .quote { font-size: 30px; line-height: 36px; } }
+.feat-grid { display: grid; grid-template-columns: 1fr; gap: 48px 32px; }
+@media (min-width: 600px) { .feat-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 960px) { .feat-grid { grid-template-columns: repeat(3, 1fr); } }
+.feat { display: flex; flex-direction: column; gap: 8px; }
+.feat svg { margin-bottom: 8px; }
+.feat-title { font: 700 20px/28px var(--font-head); letter-spacing: -0.01em; color: var(--navy); }
+.feat p { max-width: 34ch; }
