@@ -19,7 +19,8 @@ GA4 loads through `NEXT_PUBLIC_GA_ID`, lazily (`strategy="lazyOnload"`), so it n
 | `team_trial_click` | A "Book a team trial" button is clicked | `location` |
 | `faq_open` | A FAQ item is opened | `slug` |
 | `video_play` | The hero video starts | `trigger` (auto or button) |
-| `outbound_instagram_click` | An Instagram link is clicked | none |
+| `outbound_instagram_click` | The Instagram icon is clicked | `location` |
+| `outbound_social_click` | The Facebook or X icon is clicked | `location` (facebook or x) |
 | `scroll_75` | The visitor scrolls past 75 percent of a page | none |
 
 Click events are delegated from one listener in `components/Analytics.tsx`, using `data-track` and `data-location` attributes on links. To track a new button, add those two attributes.

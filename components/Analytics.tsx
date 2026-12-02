@@ -7,7 +7,7 @@ const GA = process.env.NEXT_PUBLIC_GA_ID;
 const CLARITY = process.env.NEXT_PUBLIC_CLARITY_ID;
 
 const DELEGATED = new Set<string>([
-  "whatsapp_click", "phone_click", "email_click", "tour_cta_click", "team_trial_click", "outbound_instagram_click",
+  "whatsapp_click", "phone_click", "email_click", "tour_cta_click", "team_trial_click", "outbound_instagram_click", "outbound_social_click",
 ]);
 
 export function Analytics() {

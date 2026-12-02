@@ -63,3 +63,4 @@ Every default taken where the brief or the source files left a gap or a conflict
 38. **Chat assistant** is named "Reko", with the subtitle "Get your FAQs answered". The contact intro reads "Chat with Reko". The first chat message still reads "Hello, welcome to Rekon Workspace. How many seats is your team looking for?".
 39. **Footer copyright** reads 2027 on the site owner's instruction.
 40. **Map** replaced by the supplied illustrated street map (`public/media/map-hsr-layout-illustrated.png`). It still links to Google Maps for directions.
+41. **Social icons.** The footer shows Instagram, Facebook and X icons (white circles made from the supplied black icons) linked to the three URLs the site owner gave, opening in a new tab. The Instagram link is `instagram.com/rekon.workspace`, which differs from the handle `@rekonworkspace` in the Brand Guidelines. Please confirm which is the real account. All three URLs are in the schema `sameAs` list.

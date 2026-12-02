@@ -32,7 +32,7 @@ function hoursSpec() {
 }
 
 export function organization(): Node {
-  const sameAs = [facts.instagramUrl, facts.gbpUrl, facts.linkedinUrl].filter(Boolean);
+  const sameAs = [facts.instagramUrl, facts.facebookUrl, facts.xUrl, facts.gbpUrl, facts.linkedinUrl].filter(Boolean);
   return {
     "@type": "Organization",
     "@id": ids.org,
@@ -72,7 +72,7 @@ export function localBusiness(): Node {
     openingHoursSpecification: hoursSpec(),
     areaServed: { "@type": "Place", name: "HSR Layout, Bengaluru" },
     knowsAbout: ["managed office space", "coworking", "office space for teams"],
-    sameAs: [facts.instagramUrl, facts.gbpUrl, facts.linkedinUrl].filter(Boolean),
+    sameAs: [facts.instagramUrl, facts.facebookUrl, facts.xUrl, facts.gbpUrl, facts.linkedinUrl].filter(Boolean),
   };
 }
 

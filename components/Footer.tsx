@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { facts } from "@/content/facts";
 import { site } from "@/content/site";
@@ -16,6 +17,19 @@ export function Footer() {
         <div className="footer-col" style={{ flex: "1 1 280px", gap: 20 }}>
           <Logo variant="white" />
           <p>Managed office space for teams<br />in HSR Layout, Bengaluru.</p>
+          <ul className="social" aria-label="Rekon Workspace on social media">
+            {[
+              { name: "Instagram", href: site.instagram.url, icon: "instagram", track: "outbound_instagram_click" },
+              { name: "Facebook", href: site.facebook.url, icon: "facebook", track: "outbound_social_click" },
+              { name: "X", href: site.x.url, icon: "x", track: "outbound_social_click" },
+            ].map((s) => (
+              <li key={s.name}>
+                <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={`Rekon Workspace on ${s.name}`} data-track={s.track} data-location={s.icon}>
+                  <Image src={`/social/${s.icon}-white.png`} alt="" width={32} height={32} />
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
         <address className="footer-col" style={{ fontStyle: "normal" }}>
           <p className="label">Visit</p>
@@ -35,7 +49,6 @@ export function Footer() {
           <Link href="/pricing">Pricing</Link>
           {publishedPosts().length > 0 && <Link href="/blog">Insights</Link>}
           <Link href="/privacy">Privacy</Link>
-          <a href={site.instagram.url} target="_blank" rel="noopener noreferrer" data-track="outbound_instagram_click">Instagram</a>
         </nav>
       </div>
       <div className="wrap footer-base">

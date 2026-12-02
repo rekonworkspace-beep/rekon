@@ -84,6 +84,8 @@ export const facts = {
   gbpUrl: process.env.NEXT_PUBLIC_GBP_URL || undefined,
   linkedinUrl: process.env.NEXT_PUBLIC_LINKEDIN_URL || undefined,
   instagramUrl: site.instagram.url,
+  facebookUrl: site.facebook.url,
+  xUrl: site.x.url,
   founder: { name: "Akhil Godavarthy", role: "Founder", consent: site.showFounder },
 } as const;
 

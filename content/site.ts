@@ -31,7 +31,9 @@ export const site = {
   /** Keep in sync with the dates the content was actually reviewed. */
   reviewed: { faq: "2026-12-01", pricing: "2026-12-01", landing: "2026-12-01", privacy: "2026-12-01" },
 
-  instagram: { handle: "@rekonworkspace", url: "https://www.instagram.com/rekonworkspace/" },
+  instagram: { handle: "@rekon.workspace", url: "https://www.instagram.com/rekon.workspace/" },
+  facebook: { url: "https://www.facebook.com/rekonworkspace/" },
+  x: { url: "https://x.com/rekonworkspace" },
 } as const;
 
 /** Formats a seat band list from the minimum, e.g. 50 to 100, 100 to 150, 150 to 200, 200 and above. */

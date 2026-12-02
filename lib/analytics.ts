@@ -3,7 +3,7 @@
 export type EventName =
   | "generate_lead" | "whatsapp_click" | "phone_click" | "email_click" | "tour_cta_click"
   | "team_trial_click" | "chatbot_start" | "chatbot_complete" | "callback_submit" | "plan_finder_submit"
-  | "faq_open" | "video_play" | "outbound_instagram_click" | "scroll_75" | "pricing_submit";
+  | "faq_open" | "video_play" | "outbound_instagram_click" | "outbound_social_click" | "scroll_75" | "pricing_submit";
 
 type Gtag = (...args: unknown[]) => void;
 declare global {
