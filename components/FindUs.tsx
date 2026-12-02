@@ -14,7 +14,7 @@ export function FindUs() {
   const multiple = locations.length > 1;
   const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`Rekon Work Space, ${loc.address}`)}`;
   return (
-    <section id="find-us" className="find section s-sand" aria-labelledby="find-title" style={{ paddingBlock: 80 }}>
+    <section id="find-us" className="find s-sand" aria-labelledby="find-title">
       <div className="wrap">
         {loc.mapsEmbedUrl ? (
           <iframe className="map-frame" title={`Map of ${loc.name}`} src={loc.mapsEmbedUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />

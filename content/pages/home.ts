@@ -25,7 +25,7 @@ export const home = {
       { icon: "team", title: "A team that runs the space", body: "Front desk, housekeeping and support, so yours can focus." },
       { icon: "calendar", title: "A predictable monthly cost", body: "One clear price, with inclusions stated up front." },
       { icon: "pin", title: "Close to home", body: "In HSR Layout, a shorter commute for the people who make your team." },
-      { icon: "design", title: "Customised interior design", body: "An interior designed around your team." },
+      { icon: "design", title: "Customised interior design", body: "An interior designed to your taste, suited for your team." },
     ],
   },
 

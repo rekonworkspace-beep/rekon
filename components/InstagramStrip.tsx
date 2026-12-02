@@ -11,7 +11,7 @@ export function InstagramStrip() {
   const ready = tiles.length >= 4;
   if (!ready && isProd) return null;
   return (
-    <section className="section s-sand" aria-labelledby="ig-title" style={{ paddingBlock: 88 }}>
+    <section className="ig-sec s-sand" aria-labelledby="ig-title">
       <div className="wrap">
         <div className="ig-head">
           <h2 id="ig-title" className="h2">{home.instagram.heading}</h2>

@@ -173,7 +173,7 @@ a { color: var(--link, var(--teal)); }
 @media (min-width: 900px) { .nav { display: flex; } .nav-toggle { display: none; } }
 
 /* Hero */
-.hero { padding-block: 40px 72px; }
+.hero { padding-block: 24px 48px; }
 .hero .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 56px; }
 .hero-copy { flex: 1 1 420px; display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
 .hero-copy .lead { max-width: 520px; font-weight: 400; }
@@ -209,7 +209,7 @@ mark.confirm { background: #fff3b0; color: #3b2f00; padding: 0 3px; outline: 1px
 .sec { display: flex; align-items: center; gap: 16px; padding-bottom: 40px; }
 .sec i { flex: 1; height: 1px; background: var(--cloud); }
 .s-mist .sec i { background: #b8c8dc; }
-.section { padding-block: 72px; }
+.section { padding-block: 56px; }
 @media (min-width: 768px) { .section { padding-block: 96px; } }
 
 /* Plan finder band */
@@ -243,7 +243,7 @@ mark.confirm { background: #fff3b0; color: #3b2f00; padding: 0 3px; outline: 1px
 }
 
 /* FAQ, matches the reference screenshot */
-.faq { padding-block: 88px; }
+.faq { padding-block: 56px; }
 .faq-col { max-width: 880px; }
 .faq-list { border-top: 1px solid var(--cloud); margin-top: 48px; }
 .faq-list details { border-bottom: 1px solid var(--cloud); }
@@ -331,10 +331,11 @@ mark.confirm { background: #fff3b0; color: #3b2f00; padding: 0 3px; outline: 1px
 }
 
 /* Testimonial band and "What sets us apart" */
-.proof { position: relative; overflow: hidden; padding-block: 72px; min-height: 285px; display: flex; align-items: center; }
+.proof { position: relative; overflow: hidden; padding-block: 56px; min-height: 285px; display: flex; align-items: center; }
 .proof .wrap { position: relative; }
 .proof-roof { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.proof-line { position: absolute; left: 60%; bottom: 0; width: 130%; height: 4px; background: var(--marigold); transform-origin: left bottom; transform: rotate(-30deg); pointer-events: none; }
+/* Anchored to the top right corner and rising at 30 degrees, so it always meets the corner of the page */
+.proof-line { position: absolute; right: 0; top: 0; width: 220%; height: 4px; background: var(--marigold); transform-origin: right top; transform: rotate(-30deg); pointer-events: none; }
 .proof-fig { max-width: 760px; margin: 0; display: flex; flex-direction: column; gap: 16px; }
 .quote { margin: 0; font: 700 22px/30px var(--font-head); letter-spacing: -0.02em; color: #fff; }
 .proof-cap { font: 500 14px/20px var(--font-body); color: var(--mist); }
@@ -347,7 +348,47 @@ mark.confirm { background: #fff3b0; color: #3b2f00; padding: 0 3px; outline: 1px
 .feat svg { margin-bottom: 8px; }
 .feat-title { font: 700 20px/28px var(--font-head); letter-spacing: -0.01em; color: var(--navy); }
 .feat p { max-width: 34ch; }
-@media (max-width: 899px) { .proof-line { display: none; } }
 
 .map-img { flex: 2 1 520px; display: block; line-height: 0; }
 .map-img img { width: 100%; height: auto; }
+
+/* Section spacing: compact on phones, roomy from tablet up */
+.find { padding-block: 48px; }
+.ig-sec { padding-block: 48px; }
+@media (min-width: 768px) {
+  .hero { padding-block: 40px 72px; }
+  .proof { padding-block: 72px; }
+  .faq { padding-block: 88px; }
+  .find { padding-block: 80px; }
+  .ig-sec { padding-block: 88px; }
+}
+
+/* Phones */
+.text-link { display: inline-flex; align-items: center; min-height: 44px; }
+.crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+.footer-col a { display: inline-flex; align-items: center; min-height: 44px; }
+.footer .footer-col { gap: 0; }
+.footer .footer-col .label, .footer .footer-col p { margin-bottom: 8px; }
+@media (max-width: 767px) {
+  .card-white, .chat { min-height: 0; }
+  .chat-body { min-height: 260px; max-height: 420px; }
+  .feat-grid { gap: 32px; }
+  .ig-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .plan { padding-top: 36px; padding-bottom: 32px; }
+  .trial { padding: 24px 20px; }
+  .cta-band { padding: 28px 20px; }
+  .sec { padding-bottom: 24px; }
+  .why-grid { gap: 32px; }
+  .hero-actions { gap: 8px 20px; }
+  .find .wrap { gap: 24px; }
+  .map-frame, .map-img { flex-basis: 100%; }
+  .footer-grid { padding-block: 48px 24px; gap: 32px; }
+  .btn { width: auto; }
+  .finder .btn { width: 100%; }
+  .stack-form .btn, .card-white .btn { align-self: stretch !important; }
+}
+@media (max-width: 380px) {
+  .logo-link img { width: 140px; }
+  .plan .price { font-size: 34px; line-height: 42px; }
+  .quote { font-size: 20px; line-height: 28px; }
+}

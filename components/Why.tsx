@@ -7,7 +7,7 @@ const icons: Record<string, React.ReactNode> = {
   rooms: (<><path d="M3 9h18" /><path d="M6 9v10" /><path d="M18 9v10" /><path d="M5 5h14" /><circle cx="12" cy="14" r="1.2" fill="#F2A33A" stroke="none" /></>),
   team: (<><circle cx="9" cy="8" r="3" /><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" /><circle cx="17" cy="9" r="2.2" /><circle cx="18" cy="14.5" r="1.1" fill="#F2A33A" stroke="none" /></>),
   calendar: (<><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M3 10h18" /><path d="M8 3v4" /><path d="M16 3v4" /><circle cx="12" cy="15" r="1.2" fill="#F2A33A" stroke="none" /></>),
-  design: (<><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19z" /><path d="M14 7l3 3" /><circle cx="19" cy="19" r="1.2" fill="#F2A33A" stroke="none" /></>),
+  design: (<><path d="M9 3h6l3 9H6z" /><path d="M12 12v6" /><path d="M8 21h8" /><circle cx="12" cy="7.5" r="1.2" fill="#F2A33A" stroke="none" /></>),
   pin: (<><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z" /><circle cx="12" cy="10" r="1.4" fill="#F2A33A" stroke="none" /></>),
 };
 
