@@ -8,7 +8,7 @@ export const home = {
   lead: `Rekon Workspace is a managed, ready to move in office space for teams of ${site.minSeats} seats and above in HSR Layout, Bengaluru, close to the Outer Ring Road. We run the space for you, so your whole team can get on with work.`,
   heroCta: { label: "Book a tour", href: "#contact" },
   heroLink: { label: "See plans", href: "#plans" },
-  heroImageAlt: "The Rekon Workspace floor in HSR Layout, Bengaluru, with a team at work in natural light",
+  heroImageAlt: "A bright open plan office with exposed beams and pendant lights, with colleagues talking in the background",
 
   finder: {
     eyebrow: "Find your fit",
@@ -25,6 +25,7 @@ export const home = {
       { icon: "team", title: "A team that runs the space", body: "Front desk, housekeeping and support, so yours can focus." },
       { icon: "calendar", title: "A predictable monthly cost", body: "One clear price, with inclusions stated up front." },
       { icon: "pin", title: "Close to home", body: "In HSR Layout, a shorter commute for the people who make your team." },
+      { icon: "design", title: "Customised interior design", body: "An interior designed around your team." },
     ],
   },
 

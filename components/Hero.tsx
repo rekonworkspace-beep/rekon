@@ -1,3 +1,4 @@
+import { preload } from "react-dom";
 import { home } from "@/content/pages/home";
 import { site } from "@/content/site";
 import { hasAsset } from "@/lib/assets";
@@ -7,6 +8,7 @@ import { Roofline } from "./Roofline";
 
 export function Hero() {
   const hasVideo = hasAsset("media/hero-poster.jpg") && hasAsset("media/hero.mp4");
+  if (hasVideo) preload("/media/hero-poster.jpg", { as: "image", fetchPriority: "high" });
   return (
     <section className="hero s-sand" aria-labelledby="hero-title" id="top">
       <div className="wrap">
