@@ -6,7 +6,7 @@ import { hasAsset } from "@/lib/assets";
 import { AssetSlot } from "./AssetSlot";
 import { Txt } from "./Txt";
 
-const MAP_IMAGE = "media/map-hsr-layout-outer-ring-road.png";
+const MAP_IMAGE = "media/map-hsr-layout-illustrated.png";
 
 /** Renders locations[0] today. `locations` is an array so a slider can be added without a rewrite. */
 export function FindUs() {
@@ -20,7 +20,7 @@ export function FindUs() {
           <iframe className="map-frame" title={`Map of ${loc.name}`} src={loc.mapsEmbedUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
         ) : hasAsset(MAP_IMAGE) ? (
           <a className="map-img" href={mapsLink} target="_blank" rel="noopener noreferrer" aria-label="Open Rekon Workspace in Google Maps">
-            <Image src={`/${MAP_IMAGE}`} alt="Map of the Outer Ring Road in HSR Layout with the Rekon Workspace pin between 12th Main Road and 14th Main Road" width={834} height={569} sizes="(min-width: 960px) 620px, 100vw" quality={90} />
+            <Image src={`/${MAP_IMAGE}`} alt="Street map of HSR Layout with the Rekon Workspace pin on the north side of the Outer Ring Road, near 12th Main Road and 13th Main Road" width={1412} height={1114} sizes="(min-width: 960px) 728px, 100vw" quality={90} />
           </a>
         ) : (
           <AssetSlot kind="map" label="HSR Layout map with the Rekon pin" className="map-frame" />
