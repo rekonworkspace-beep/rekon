@@ -1,4 +1,3 @@
-import { confirm } from "../confirm";
 import { facts } from "../facts";
 import { site } from "../site";
 
@@ -23,7 +22,6 @@ export const home = {
     items: [
       { icon: "wifi", title: "Reliable internet", body: "Internet is included in your monthly price." },
       { icon: "rooms", title: "Meeting rooms", body: "Meeting rooms are included in your monthly price." },
-      { icon: "shield", title: "Security and access", body: confirm("access control and CCTV") },
       { icon: "team", title: "A team that runs the space", body: "Front desk, housekeeping and support, so yours can focus." },
       { icon: "calendar", title: "A predictable monthly cost", body: "One clear price, with inclusions stated up front." },
       { icon: "pin", title: "Close to home", body: "In HSR Layout, a shorter commute for the people who make your team." },

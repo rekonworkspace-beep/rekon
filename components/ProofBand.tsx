@@ -6,7 +6,7 @@ import { Roofline } from "./Roofline";
 /** Navy testimonial band. Hidden in production until a real, consented quote exists. */
 export function ProofBand() {
   const t = founderTestimonial;
-  const ready = !!t && t.consent && t.quote.trim().split(/\s+/).length <= 25;
+  const ready = !!t && t.consent && t.quote.trim().length > 0;
   if (!ready && isProd) return null;
   return (
     <section className="proof s-navy" aria-label="What a client says">
@@ -16,7 +16,7 @@ export function ProofBand() {
         {ready ? (
           <figure className="proof-fig">
             <blockquote className="quote">{t!.quote}</blockquote>
-            <figcaption className="proof-cap">{t!.name}, {t!.role}, {t!.company}</figcaption>
+            <figcaption className="proof-cap">{[t!.name, t!.role, t!.company].filter(Boolean).join(", ")}</figcaption>
           </figure>
         ) : (
           <AssetSlot kind="quote" label="Vedantu founder testimonial, 25 words at most, with written consent" />
