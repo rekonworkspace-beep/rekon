@@ -81,7 +81,7 @@ export function LeadForm(p: Props) {
     return (
       <div ref={statusRef} tabIndex={-1} role="status" className="form-status ok" style={finder ? { flex: "1 1 100%" } : undefined}>
         {p.successText ?? "Thank you. A person replies the same day with tour times."}{" "}
-        <a href={fallback} style={{ color: "inherit" }} data-track="whatsapp_click" data-location="form_success">Continue on WhatsApp</a>
+        <a href={fallback} target="_blank" rel="noopener noreferrer" style={{ color: "inherit" }} data-track="whatsapp_click" data-location="form_success">Continue on WhatsApp</a>
       </div>
     );
   }
@@ -138,7 +138,7 @@ export function LeadForm(p: Props) {
         {status === "error" && (
           <p className="form-status err">
             We could not send that just now. Please message us on WhatsApp instead:{" "}
-            <a href={fallback} style={{ color: "inherit" }} data-track="whatsapp_click" data-location="form_error">Message us on WhatsApp</a>.
+            <a href={fallback} target="_blank" rel="noopener noreferrer" style={{ color: "inherit" }} data-track="whatsapp_click" data-location="form_error">Message us on WhatsApp</a>.
           </p>
         )}
       </div>

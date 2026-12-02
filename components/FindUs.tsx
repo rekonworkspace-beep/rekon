@@ -19,7 +19,7 @@ export function FindUs() {
         {loc.mapsEmbedUrl ? (
           <iframe className="map-frame" title={`Map of ${loc.name}`} src={loc.mapsEmbedUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
         ) : hasAsset(MAP_IMAGE) ? (
-          <a className="map-img" href={mapsLink} rel="noopener" aria-label="Open Rekon Workspace in Google Maps">
+          <a className="map-img" href={mapsLink} target="_blank" rel="noopener noreferrer" aria-label="Open Rekon Workspace in Google Maps">
             <Image src={`/${MAP_IMAGE}`} alt="Map of the Outer Ring Road in HSR Layout with the Rekon Workspace pin between 12th Main Road and 14th Main Road" width={834} height={569} sizes="(min-width: 960px) 620px, 100vw" quality={90} />
           </a>
         ) : (
@@ -29,7 +29,7 @@ export function FindUs() {
           <p className="label">{home.find.eyebrow}</p>
           <h2 id="find-title" className="h1">{home.find.heading}</h2>
           <address className="addr"><Txt>{loc.address}</Txt></address>
-          <a href={mapsLink} rel="noopener">{home.find.note}</a>
+          <a href={mapsLink} target="_blank" rel="noopener noreferrer">{home.find.note}</a>
           {multiple && <p className="caption">More locations are listed below.</p>}
         </div>
       </div>

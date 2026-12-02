@@ -19,7 +19,7 @@ export function Hero() {
           <p className="lead enter d2">{home.lead}</p>
           <div className="hero-actions enter d2">
             <a className="btn btn-navy" href={home.heroCta.href} data-track="tour_cta_click" data-location="hero">{home.heroCta.label}</a>
-            <a className="text-link" href={home.heroLink.href}>{home.heroLink.label}</a>
+            <a className="btn" href={home.heroLink.href}>{home.heroLink.label}</a>
           </div>
         </div>
         <div className="hero-media">

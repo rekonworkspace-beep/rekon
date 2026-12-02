@@ -73,7 +73,7 @@ export default function PricingPage() {
             waFallback={whatsappLink(whatsappMessages.generic)}
           />
           <p style={{ paddingTop: 24 }}>
-            {pricing.nextHeading} <a href={whatsappLink(whatsappMessages.card)} data-track="whatsapp_click" data-location="pricing">Message us on WhatsApp</a>.
+            {pricing.nextHeading} <a href={whatsappLink(whatsappMessages.card)} target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-location="pricing">Message us on WhatsApp</a>.
           </p>
         </div>
       </section>

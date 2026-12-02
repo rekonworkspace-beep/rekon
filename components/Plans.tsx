@@ -1,4 +1,5 @@
 import { home } from "@/content/pages/home";
+import { extProps } from "@/lib/links";
 import { visiblePlans } from "@/content/plans";
 import { Txt } from "./Txt";
 
@@ -20,6 +21,7 @@ export function Plans() {
               <a
                 className={`btn ${p.cta.style === "outline" ? "btn-line" : ""}`}
                 href={p.cta.href}
+                {...extProps(p.cta.href)}
                 data-track={p.cta.track}
                 data-location={`plan_${p.id}`}
               >

@@ -40,36 +40,36 @@ export const faq: FaqItem[] = [
   {
     slug: "office-space-cost",
     question: "How much does office space at Rekon Workspace cost?",
-    answer: `Plans start from ${from} per seat per month. That is a starting price, not a flat rate for every seat. For teams of ${min} seats and above the final price depends on the space and how it is configured, so we give a tailored quote after a short call or a tour. ${facts.price.gst}`,
-    confirm: ["GST wording"],
+    answer: `Plans start from ${from} per seat per month. That is a starting price, not a flat rate for every seat. For teams of ${min} seats and above the final price depends on the space and how it is configured, so we give a tailored quote after a short call or a tour.`,
+    confirm: [],
     pages: ["home"],
   },
   {
     slug: "monthly-cost-inclusions",
     question: "What is included in the monthly cost?",
-    answer: `Your monthly cost includes internet, meeting rooms and housekeeping, run by the Rekon team at the front desk. We state inclusions up front so you can plan one predictable monthly figure. Ask us for the written list of inclusions and any extras before you decide. ${facts.includedConfirm}`,
-    confirm: ["inclusions list"],
+    answer: `Your monthly cost includes internet, meeting rooms and housekeeping, run by the Rekon team at the front desk. We state inclusions up front so you can plan one predictable monthly figure. Ask us for the written list of inclusions and any extras before you decide.`,
+    confirm: [],
     pages: ["home"],
   },
   {
     slug: "agreement-length",
     question: "How long is the agreement?",
-    answer: `Team agreements at Rekon Workspace typically run from 12 to 36 months, and larger or growing teams can ask for flexible terms. We put the length, notice period and price in writing before you commit, so there is nothing to guess later. If your plans may change during the term, tell us early. ${facts.agreementConfirm}`,
-    confirm: ["term"],
+    answer: `Team agreements at Rekon Workspace typically run from 12 to 36 months, and larger or growing teams can ask for flexible terms. We put the length, notice period and price in writing before you commit, so there is nothing to guess later. If your plans may change during the term, tell us early.`,
+    confirm: [],
     pages: ["home"],
   },
   {
     slug: "visit-before-you-decide",
     question: "Can we visit before we decide?",
-    answer: `Yes. Book a tour and we will show you the floor, the meeting rooms and the team area. A person replies the same day with tour times. If you want to be sure, bring the whole team for a trial day and see how everyone works in the space. ${facts.trialConfirm}`,
-    confirm: ["trial day terms"],
+    answer: `Yes. Book a tour and we will show you the floor, the meeting rooms and the team area. A person replies the same day with tour times. If you want to be sure, bring the whole team for a trial day and see how everyone works in the space.`,
+    confirm: [],
     pages: ["home"],
   },
   {
     slug: "where-is-rekon-workspace",
     question: "Where is Rekon Workspace and how do I get there?",
-    answer: `Rekon Workspace is at ${facts.address}, in HSR Layout 5th Sector, opposite the Outer Ring Road. It is close to Silk Board, Agara and Koramangala, which suits teams whose people live nearby. Message us on WhatsApp if you would like directions. ${facts.parkingConfirm}`,
-    confirm: ["parking and travel times"],
+    answer: `Rekon Workspace is at ${facts.address}, in HSR Layout 5th Sector, opposite the Outer Ring Road. It is close to Silk Board, Agara and Koramangala, which suits teams whose people live nearby. Message us on WhatsApp if you would like directions.`,
+    confirm: [],
     pages: ["home"],
   },
   {
@@ -106,8 +106,8 @@ export const faq: FaqItem[] = [
   {
     slug: "what-changes-the-price",
     question: "What can change the price of office space for my team?",
-    answer: `Three things shape the price: the size of your team, how the space is configured and the length of your agreement. Meeting room needs and any extras agreed in writing can also change the monthly figure. We state every item up front, so there are no surprises later. ${facts.includedConfirm}`,
-    confirm: ["inclusions list"],
+    answer: `Three things shape the price: the size of your team, how the space is configured and the length of your agreement. Meeting room needs and any extras agreed in writing can also change the monthly figure. We state every item up front, so there are no surprises later.`,
+    confirm: [],
     pages: ["pricing"],
   },
   {
@@ -121,8 +121,8 @@ export const faq: FaqItem[] = [
   {
     slug: "how-to-get-a-quote",
     question: "How do I get a quote for my team?",
-    answer: `Book a tour or send us your team size and we will reply with tour times. Share your seat count, a preferred date and your WhatsApp number in the form on this page. We build the quote around what you need, and we put the price, term and inclusions in writing before you commit. ${facts.replyConfirm}`,
-    confirm: ["reply promise"],
+    answer: `Book a tour or send us your team size and we will reply with tour times. Share your seat count, a preferred date and your WhatsApp number in the form on this page. We build the quote around what you need, and we put the price, term and inclusions in writing before you commit.`,
+    confirm: [],
     pages: ["pricing"],
   },
 
@@ -130,15 +130,15 @@ export const faq: FaqItem[] = [
   {
     slug: "hsr-layout-location",
     question: "Where is Rekon Workspace in HSR Layout?",
-    answer: `Rekon Workspace is in HSR Layout 5th Sector, opposite the Outer Ring Road, in Jakkasandra, Bengaluru 560102. The full address is ${facts.address}. It is close to Silk Board and Agara, so it suits teams whose people live in HSR Layout and nearby. ${facts.parkingConfirm}`,
-    confirm: ["parking and travel times"],
+    answer: `Rekon Workspace is in HSR Layout 5th Sector, opposite the Outer Ring Road, in Jakkasandra, Bengaluru 560102. The full address is ${facts.address}. It is close to Silk Board and Agara, so it suits teams whose people live in HSR Layout and nearby.`,
+    confirm: [],
     pages: ["office-space-hsr-layout"],
   },
   {
     slug: "ready-to-move-in",
     question: "Is the office space in HSR Layout ready to move in?",
-    answer: `Yes. Rekon Workspace is managed, ready to move in office space, so your team arrives to a working floor with internet, meeting rooms and housekeeping in place. There is no fit out for you to plan. Ask us for the written list of what is included before you decide. ${facts.includedConfirm}`,
-    confirm: ["inclusions list"],
+    answer: `Yes. Rekon Workspace is managed, ready to move in office space, so your team arrives to a working floor with internet, meeting rooms and housekeeping in place. There is no fit out for you to plan. Ask us for the written list of what is included before you decide.`,
+    confirm: [],
     pages: ["office-space-hsr-layout"],
   },
   {
@@ -151,8 +151,8 @@ export const faq: FaqItem[] = [
   {
     slug: "near-silk-board-outer-ring-road",
     question: "Is Rekon Workspace near Silk Board and the Outer Ring Road?",
-    answer: `Yes. Rekon Workspace is opposite the Outer Ring Road in HSR Layout 5th Sector, close to Silk Board, Agara and Koramangala. We do not quote travel times here because they change with traffic. If the commute matters to your team, visit at the time your people would travel. ${facts.parkingConfirm}`,
-    confirm: ["parking and travel times"],
+    answer: `Yes. Rekon Workspace is opposite the Outer Ring Road in HSR Layout 5th Sector, close to Silk Board, Agara and Koramangala. We do not quote travel times here because they change with traffic. If the commute matters to your team, visit at the time your people would travel.`,
+    confirm: [],
     pages: ["office-space-hsr-layout"],
   },
   {

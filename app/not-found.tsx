@@ -13,7 +13,7 @@ export default function NotFound() {
         <div className="hero-actions">
           <a className="btn btn-navy" href="/#plans">See plans</a>
           <a className="text-link" href="/#faq">Read the FAQ</a>
-          <a className="text-link" href={whatsappLink(whatsappMessages.generic)} data-track="whatsapp_click" data-location="not_found">Message us on WhatsApp</a>
+          <a className="text-link" href={whatsappLink(whatsappMessages.generic)} target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-location="not_found">Message us on WhatsApp</a>
         </div>
       </div>
     </section>

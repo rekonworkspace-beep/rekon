@@ -37,7 +37,7 @@ export function Contact() {
             <h3 className="h2">{c.wa.title}</h3>
             <p>{c.wa.body}</p>
             <p className="wa-number"><Txt>{facts.whatsapp.display}</Txt></p>
-            <a className="btn btn-teal" style={{ alignSelf: "flex-start" }} href={whatsappLink(whatsappMessages.card)} data-track="whatsapp_click" data-location="contact_card">{c.wa.button}</a>
+            <a className="btn btn-teal" style={{ alignSelf: "flex-start" }} href={whatsappLink(whatsappMessages.card)} target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-location="contact_card">{c.wa.button}</a>
             <div className="qr-row">
               {hasAsset("media/whatsapp-qr.png") ? (
                 <Image src="/media/whatsapp-qr.png" alt="QR code that opens a WhatsApp chat with Rekon Workspace" width={120} height={120} />

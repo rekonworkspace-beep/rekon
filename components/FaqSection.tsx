@@ -38,7 +38,7 @@ export function FaqSection({ items, id = "faq", label = "Questions", heading, re
             <p className="caption">Last reviewed: {formatDateLong(reviewed)}</p>
             <p>
               Still have a question?{" "}
-              <a href={whatsappLink(whatsappMessages.faq)} data-track="whatsapp_click" data-location="faq">Message us on WhatsApp.</a>
+              <a href={whatsappLink(whatsappMessages.faq)} target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-location="faq">Message us on WhatsApp.</a>
             </p>
           </div>
         </div>

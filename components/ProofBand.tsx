@@ -11,7 +11,11 @@ export function ProofBand() {
   return (
     <section className="proof s-navy" aria-label="What a client says">
       <Roofline className="proof-roof" offsets={[20, 76, 132]} viewBox="0 0 1440 285" preserve="xMidYMid slice" />
-      <span className="proof-line" aria-hidden="true" />
+      <svg className="proof-line" aria-hidden="true" focusable="false">
+        <svg x="100%" y="0" overflow="visible">
+          <line x1="0" y1="0" x2="-3000" y2="1732.05" stroke="#F2A33A" strokeWidth="4" />
+        </svg>
+      </svg>
       <div className="wrap">
         {ready ? (
           <figure className="proof-fig">

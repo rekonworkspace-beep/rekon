@@ -35,7 +35,7 @@ export function Footer() {
           <Link href="/pricing">Pricing</Link>
           {publishedPosts().length > 0 && <Link href="/blog">Insights</Link>}
           <Link href="/privacy">Privacy</Link>
-          <a href={site.instagram.url} rel="noopener" data-track="outbound_instagram_click">Instagram</a>
+          <a href={site.instagram.url} target="_blank" rel="noopener noreferrer" data-track="outbound_instagram_click">Instagram</a>
         </nav>
       </div>
       <div className="wrap footer-base">

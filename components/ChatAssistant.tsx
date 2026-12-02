@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { extProps } from "@/lib/links";
 import { scriptedEngine, type ChatMessage, type ChatState, type QuickReply } from "@/lib/chat/engine";
 import { submitLead, track } from "@/lib/analytics";
 
@@ -86,7 +87,7 @@ export function ChatAssistant(p: Props) {
             {m.text}
             {m.link && (
               <div style={{ paddingTop: 8 }}>
-                <a href={m.link.href} data-track="whatsapp_click" data-location="chat">{m.link.label}</a>
+                <a href={m.link.href} {...extProps(m.link.href)} data-track="whatsapp_click" data-location="chat">{m.link.label}</a>
               </div>
             )}
           </div>
