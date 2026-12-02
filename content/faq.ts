@@ -1,4 +1,3 @@
-import { confirm } from "./confirm";
 import { facts } from "./facts";
 import { site } from "./site";
 
@@ -69,8 +68,8 @@ export const faq: FaqItem[] = [
   {
     slug: "where-is-rekon-workspace",
     question: "Where is Rekon Workspace and how do I get there?",
-    answer: `Rekon Workspace is at ${facts.address}, in HSR Layout 5th Sector, opposite the Outer Ring Road. It is close to Silk Board, Agara and Koramangala, which suits teams whose people live nearby. Message us on WhatsApp if you would like directions. ${confirm("address, parking and travel times")}`,
-    confirm: ["address", "address, parking and travel times"],
+    answer: `Rekon Workspace is at ${facts.address}, in HSR Layout 5th Sector, opposite the Outer Ring Road. It is close to Silk Board, Agara and Koramangala, which suits teams whose people live nearby. Message us on WhatsApp if you would like directions. ${facts.parkingConfirm}`,
+    confirm: ["parking and travel times"],
     pages: ["home"],
   },
   {
@@ -132,7 +131,7 @@ export const faq: FaqItem[] = [
     slug: "hsr-layout-location",
     question: "Where is Rekon Workspace in HSR Layout?",
     answer: `Rekon Workspace is in HSR Layout 5th Sector, opposite the Outer Ring Road, in Jakkasandra, Bengaluru 560102. The full address is ${facts.address}. It is close to Silk Board and Agara, so it suits teams whose people live in HSR Layout and nearby. ${facts.parkingConfirm}`,
-    confirm: ["address", "parking and travel times"],
+    confirm: ["parking and travel times"],
     pages: ["office-space-hsr-layout"],
   },
   {

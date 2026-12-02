@@ -38,10 +38,10 @@ export const facts = {
   audience: `teams of ${site.minSeats} seats and above`,
   area: "HSR Layout, Bengaluru (Bangalore) 560102",
   areaShort: "HSR Layout, Bengaluru",
-  /** Open item B. Google Business Profile address. Never print the legal 7th Sector address. */
-  address: confirm("address", "151, Opp. Outer Ring Road, Jakkasandra, 5th Sector, HSR Layout, Bengaluru 560102"),
+  /** Open item B. Confirmed by the site owner on 2 December 2026. Never print the legal 7th Sector address. */
+  address: "151, Opp. Outer Ring Road, Jakkasandra, 5th Sector, HSR Layout, Bengaluru 560102",
   addressParts: {
-    street: confirm("street address", "151, Opp. Outer Ring Road, Jakkasandra, 5th Sector"),
+    street: "151, Opp. Outer Ring Road, Jakkasandra, 5th Sector",
     locality: "HSR Layout",
     city: "Bengaluru",
     region: "Karnataka",

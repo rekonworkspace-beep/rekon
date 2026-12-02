@@ -289,8 +289,8 @@ mark.confirm { background: #fff3b0; color: #3b2f00; padding: 0 3px; outline: 1px
 .addr { font-style: normal; color: var(--navy); }
 
 /* Instagram */
-.ig-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-.ig-grid img { width: 100%; height: 260px; object-fit: cover; }
+.ig-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px; align-items: start; }
+.ig-grid img { width: 100%; height: auto; aspect-ratio: 4 / 5; }
 .ig-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px; padding-bottom: 32px; }
 
 /* Footer */
@@ -348,3 +348,6 @@ mark.confirm { background: #fff3b0; color: #3b2f00; padding: 0 3px; outline: 1px
 .feat-title { font: 700 20px/28px var(--font-head); letter-spacing: -0.01em; color: var(--navy); }
 .feat p { max-width: 34ch; }
 @media (max-width: 899px) { .proof-line { display: none; } }
+
+.map-img { flex: 2 1 520px; display: block; line-height: 0; }
+.map-img img { width: 100%; height: auto; }

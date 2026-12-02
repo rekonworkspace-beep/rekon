@@ -42,7 +42,7 @@ export function MobileMenu({ items, cta }: { items: Item[]; cta: Item }) {
           <a key={i.href} href={i.href} onClick={() => setOpen(false)}>{i.label}</a>
         ))}
         <a className="btn" href={cta.href} style={{ marginTop: 24, alignSelf: "flex-start" }}
-           onClick={() => { track("team_trial_click", { location: "mobile_menu" }); setOpen(false); }}>
+           onClick={() => { track("tour_cta_click", { location: "mobile_menu" }); setOpen(false); }}>
           {cta.label}
         </a>
       </div>

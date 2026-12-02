@@ -12,7 +12,7 @@ export function Header() {
     ...(publishedPosts().length ? [{ href: "/blog", label: "Insights" }] : []),
     { href: `${p}#contact`, label: "Find us" },
   ];
-  const cta = { href: `${p}#contact`, label: "Book a team trial" };
+  const cta = { href: `${p}#contact`, label: "Book a tour" };
   return (
     <header className="site-header s-sand">
       <div className="wrap">
@@ -23,7 +23,7 @@ export function Header() {
           ) : (
             <a key={i.href} href={i.href}>{i.label}</a>
           )))}
-          <a className="btn btn-navy" href={cta.href} data-track="team_trial_click" data-location="header">{cta.label}</a>
+          <a className="btn btn-navy" href={cta.href} data-track="tour_cta_click" data-location="header">{cta.label}</a>
         </nav>
         <MobileMenu items={items} cta={cta} />
       </div>

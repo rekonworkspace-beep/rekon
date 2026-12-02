@@ -7,7 +7,7 @@ Every default taken where the brief or the source files left a gap or a conflict
 | # | Topic | Taken | Where to change |
 |---|-------|-------|-----------------|
 | A | Minimum team size | 50 seats and above (client request in the meeting; keyword plan offer filter says 50 to 200). Brand Guidelines v2.0 and the mockup say 100 and above, so the guidelines need a v2.1 note. | `content/site.ts` (`minSeats`, `maxSeatsStated`) |
-| B | Address | Google Business Profile address, wrapped as a confirm token. The legal 7th Sector address is never printed. | `content/facts.ts` |
+| B | Address | Google Business Profile address. Confirmed as written by the site owner on 2 December 2026, so it is no longer a confirm token. The legal 7th Sector address is never printed. | `content/facts.ts` |
 | C | Fonts | Inter Tight and Inter only, self hosted from the Fontsource packages (Latin subset, `font-display: swap`). | `app/fonts.ts` |
 | D | Name | "Rekon Workspace" everywhere visible. "Rekon Work Space" only as `alternateName` and once in llms.txt. | `content/facts.ts` |
 | E | Private suite card | Built from data, `visible: false`. | `content/plans.ts` |
@@ -48,3 +48,11 @@ Every default taken where the brief or the source files left a gap or a conflict
 26. **Dates.** The "Last reviewed" dates (1 December 2026) are the date this content was written and checked against the brief. The client has not yet reviewed it. Update them when they do.
 27. **Markdown twins** (`<route>.md`) were skipped. The brief marks them optional.
 28. **Fonts in the OG image.** The 1200 by 630 image is rendered with the Inter Display cut installed on the build machine, not Inter Tight, because the SVG renderer cannot read the Fontsource files. Re-render with Inter Tight once Brandoscopy supplies the master artwork.
+
+## Added on 2 December 2026
+
+29. **Header button** reads "Book a tour" (it was "Book a team trial") and tracks as `tour_cta_click`. The team trial banner in the plans section keeps "Book a team trial".
+30. **"A peek inside" photos.** Four supplied 1080 by 1350 images are shown uncropped in `/public/instagram`, with alt text that describes what is visible. They are social post templates ("Rekon wants to share an office with you") over office photographs. The tiles are no longer links and the "@rekonworkspace on Instagram" link was removed from that section (the footer link stays). Please confirm the photographs show the real HSR Layout space. The brief says never to use stock photographs of people.
+31. **Map.** The supplied map screenshot replaces the placeholder and links to Google Maps. If `NEXT_PUBLIC_MAPS_EMBED_URL` is set, the live embed is used instead. A screenshot of Google Maps normally needs Google's attribution, so the embed is the safer long term choice.
+32. **Parking and travel times** placeholder removed from the "Find us" block. The same open item remains in the landing page "Getting here" section and in two FAQ answers.
+33. **Testimonial** (Vedantu founder) is shown in full, about 40 words, over the Brand Guidelines' 25 word limit, on the site owner's instruction. Written consent and the claims in it (private cabins, rooftop lounge, parking, tea and coffee) still need the client's confirmation.

@@ -62,7 +62,7 @@ export const home = {
   find: {
     eyebrow: "Find us",
     heading: "Close to where your people live.",
-    note: "Open Google Maps for directions.",
+    note: "Get directions in Google Maps",
   },
 
   about: {
@@ -70,5 +70,5 @@ export const home = {
     body: `${facts.founder.name} runs Rekon Workspace and is available to meet teams on a tour. Write to ${facts.email} or message us on WhatsApp.`,
   },
 
-  instagram: { heading: "A peek inside", linkLabel: `${site.instagram.handle} on Instagram` },
+  instagram: { heading: "A peek inside" },
 };
