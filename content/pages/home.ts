@@ -49,8 +49,8 @@ export const home = {
   contact: {
     eyebrow: "Get in touch",
     heading: "Reach us the way that suits you",
-    intro: "Chat with our assistant, message us on WhatsApp or leave your details. A person replies the same day with tour times.",
-    chat: { title: "Rekon assistant", subtitle: "Scripted questions, then a person follows up" },
+    intro: "Chat with Reko, message us on WhatsApp or leave your details. A person replies the same day with tour times.",
+    chat: { title: "Reko", subtitle: "Get your FAQs answered" },
     wa: {
       title: "Message us on WhatsApp",
       body: "The fastest way to get tour times, plans and directions. A person replies the same day.",

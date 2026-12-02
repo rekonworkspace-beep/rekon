@@ -60,3 +60,5 @@ Every default taken where the brief or the source files left a gap or a conflict
 35. **External links** (WhatsApp, Google Maps, Instagram) open in a new tab with `rel="noopener noreferrer"`. `lib/links.ts` has the helper for new links.
 36. **Hero buttons.** "See plans" is now a Marigold button next to the navy "Book a tour". The Brand Guidelines say one Marigold element per view, so keep an eye on that if more are added.
 37. **Mobile pass.** Tighter section spacing, no fixed minimum card heights, a two column photo strip and 44 pixel tap targets on phones. Tested at 320, 375, 390 and 768 pixels.
+38. **Chat assistant** is named "Reko", with the subtitle "Get your FAQs answered". The contact intro reads "Chat with Reko". The first chat message still reads "Hello, welcome to Rekon Workspace. How many seats is your team looking for?".
+39. **Footer copyright** reads 2027 on the site owner's instruction.

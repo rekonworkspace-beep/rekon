@@ -80,10 +80,10 @@ export function ChatAssistant(p: Props) {
         </svg>
         <div><strong>{p.title}</strong><span className="caption">{p.subtitle}</span></div>
       </div>
-      <div className="chat-body" ref={logRef} role="log" aria-live="polite" aria-label="Chat with the Rekon assistant" tabIndex={0}>
+      <div className="chat-body" ref={logRef} role="log" aria-live="polite" aria-label="Chat with Reko" tabIndex={0}>
         {messages.map((m) => (
           <div key={m.id} className={`bubble ${m.from}`}>
-            <span className="sr-only">{m.from === "bot" ? "Rekon assistant: " : "You: "}</span>
+            <span className="sr-only">{m.from === "bot" ? "Reko: " : "You: "}</span>
             {m.text}
             {m.link && (
               <div style={{ paddingTop: 8 }}>

@@ -39,7 +39,7 @@ export function Footer() {
         </nav>
       </div>
       <div className="wrap footer-base">
-        <p className="caption">© 2026 {site.name}</p>
+        <p className="caption">© 2027 {site.name}</p>
       </div>
     </footer>
   );
