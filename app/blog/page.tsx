@@ -40,14 +40,7 @@ export default function BlogIndex() {
       <section className="s-sand section">
         <div className="wrap stack">
           <Breadcrumbs trail={[{ name: pages.blog.label }]} />
-          <h1 className="h1" style={{ maxWidth: 900 }}>Blogs for teams choosing office space</h1>
-          <div className="answer-box measure">
-            <p className="lead">
-              Rekon Workspace publishes one plain guide each week for teams choosing office space in Bengaluru. Topics cover what managed
-              office space is, what it costs, how to compare options, what to ask on a tour and how HSR Layout and nearby areas compare.
-              Dates show the week each article is scheduled.
-            </p>
-          </div>
+          <h1 className="sr-only">Blogs</h1>
           <BlogFilter topics={topics} total={entries.length} />
           <nav aria-label="Jump to a month" className="month-jump">
             {months.map((m) => <a key={m.key} href={`#m-${m.key}`}>{m.label}</a>)}
