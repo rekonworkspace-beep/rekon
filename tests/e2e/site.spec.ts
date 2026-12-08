@@ -130,10 +130,27 @@ test("mobile menu: opens, traps focus, closes with Escape", async ({ page }) => 
   await expect(toggle).toBeFocused();
 });
 
+test("blogs page lists only topics up to 7 December 2026, names no author and filters by topic", async ({ page }) => {
+  await page.goto("/");
+  await page.locator(".nav").getByRole("link", { name: "Blogs" }).click();
+  await expect(page).toHaveURL(/\/blog$/);
+  const entries = page.locator("[data-blog-entry]");
+  await expect(entries).toHaveCount(23);
+  await expect(entries.first().locator("time")).toHaveAttribute("datetime", "2026-07-06");
+  await expect(entries.last().locator("time")).toHaveAttribute("datetime", "2026-12-07");
+  const text = await page.locator("main").innerText();
+  expect(text).not.toMatch(/\bBy\b|author/i);
+  expect(text).not.toContain("2026-12-14");
+  await page.getByRole("button", { name: "Costs and pricing" }).click();
+  await expect(page.locator("[data-blog-entry]:not([hidden])")).toHaveCount(4);
+  await page.getByRole("button", { name: "All" }).click();
+  await expect(page.locator("[data-blog-entry]:not([hidden])")).toHaveCount(23);
+});
+
 for (const w of [320, 375, 768, 1024, 1440]) {
   test(`no horizontal scroll at ${w}px on every page`, async ({ page }) => {
     await page.setViewportSize({ width: w, height: 900 });
-    for (const p of ["/", "/office-space-hsr-layout", "/pricing", "/privacy"]) {
+    for (const p of ["/", "/office-space-hsr-layout", "/pricing", "/privacy", "/blog"]) {
       await page.goto(p);
       const [sw, cw] = await page.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.clientWidth]);
       expect(sw, `${p} at ${w}px`).toBeLessThanOrEqual(cw);
@@ -141,7 +158,7 @@ for (const w of [320, 375, 768, 1024, 1440]) {
   });
 }
 
-for (const p of ["/", "/office-space-hsr-layout", "/pricing", "/privacy"]) {
+for (const p of ["/", "/office-space-hsr-layout", "/pricing", "/privacy", "/blog"]) {
   test(`axe: no serious or critical issues on ${p}`, async ({ page }) => {
     await page.goto(p);
     const res = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();

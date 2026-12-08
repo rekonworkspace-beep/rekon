@@ -11,7 +11,6 @@ export type Post = {
   keyTakeaways: string[];
   datePublished: string;
   dateUpdated: string;
-  author: string;
   draft: boolean;
   related: { href: string; label: string }[];
   faq: { question: string; answer: string }[];
@@ -39,7 +38,6 @@ export function getAllPosts(): Post[] {
         keyTakeaways: data.keyTakeaways ?? [],
         datePublished: data.datePublished ?? "",
         dateUpdated: data.dateUpdated ?? data.datePublished ?? "",
-        author: data.author ?? "Rekon Workspace team",
         draft: data.draft === true,
         related: data.related ?? [],
         faq: data.faq ?? [],

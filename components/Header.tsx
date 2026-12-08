@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { publishedPosts } from "@/lib/blog";
 import { Logo } from "./Logo";
 import { MobileMenu } from "./MobileMenu";
 
@@ -9,7 +8,7 @@ export function Header() {
     { href: `${p}#why`, label: "Why Rekon" },
     { href: `${p}#plans`, label: "Plans" },
     { href: `${p}#faq`, label: "FAQ" },
-    ...(publishedPosts().length ? [{ href: "/blog", label: "Insights" }] : []),
+    { href: "/blog", label: "Blogs" },
     { href: `${p}#contact`, label: "Find us" },
   ];
   const cta = { href: `${p}#contact`, label: "Book a tour" };

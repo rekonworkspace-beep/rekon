@@ -157,7 +157,6 @@ export function blogPosting(post: Post): Node {
     headline: post.title,
     description: post.description,
     mainEntityOfPage: { "@id": ids.page(path) },
-    author: { "@type": "Organization", name: post.author, url: `${site.url}/` },
     publisher: { "@id": ids.org },
     datePublished: post.datePublished,
     dateModified: post.dateUpdated,

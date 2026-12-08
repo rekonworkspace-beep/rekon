@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { facts } from "@/content/facts";
 import { site } from "@/content/site";
-import { publishedPosts } from "@/lib/blog";
 import { Logo } from "./Logo";
 import { Roofline } from "./Roofline";
 import { Txt } from "./Txt";
@@ -47,7 +46,7 @@ export function Footer() {
           <a href="/#contact" data-track="tour_cta_click" data-location="footer">Book a tour</a>
           <Link href="/office-space-hsr-layout">Office space in HSR Layout</Link>
           <Link href="/pricing">Pricing</Link>
-          {publishedPosts().length > 0 && <Link href="/blog">Insights</Link>}
+          <Link href="/blog">Blogs</Link>
           <Link href="/privacy">Privacy</Link>
         </nav>
       </div>

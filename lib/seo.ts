@@ -37,9 +37,9 @@ export const pages: Record<
   },
   blog: {
     path: "/blog",
-    title: `Insights on Managed Office Space | ${site.name}`,
-    description: `Plain answers for teams choosing managed office space in Bengaluru: what to compare, what it costs and how to decide. Written for founders and operations heads.`,
-    label: "Insights",
+    title: `Blogs on Managed Office Space for Teams | ${site.name}`,
+    description: `Plain guides for teams choosing office space in Bengaluru: what to compare, what it costs and how to decide. One new topic every week, starting in July 2026.`,
+    label: "Blogs",
     lastmod: site.reviewed.landing,
     primary: "managed office space",
     priority: 0.6,

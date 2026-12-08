@@ -52,7 +52,7 @@ const pushStrings = (v: unknown, where: string) => {
   else if (Array.isArray(v)) v.forEach((x, i) => pushStrings(x, `${where}[${i}]`));
   else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) pushStrings(x, `${where}.${k}`);
 };
-for (const m of ["facts", "faq", "plans", "pages/home", "pages/hsr", "pages/pricing", "pages/privacy"]) {
+for (const m of ["facts", "faq", "plans", "blog-calendar", "pages/home", "pages/hsr", "pages/pricing", "pages/privacy"]) {
   const mod = await import(path.join(root, "content", `${m}.ts`));
   for (const [k, v] of Object.entries(mod)) if (typeof v !== "function") pushStrings(v, `${m}:${k}`);
 }

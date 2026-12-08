@@ -18,10 +18,7 @@ const routes: Record<string, string> = {
   "/pricing": "pricing.html",
   "/privacy": "privacy.html",
 };
-if (fs.existsSync(path.join(app, "blog.html")) && fs.existsSync(path.join(root, "content/blog"))) {
-  const posts = fs.readdirSync(path.join(root, "content/blog")).filter((f) => f.endsWith(".mdx"));
-  if (posts.some((f) => !/^draft:\s*true/m.test(fs.readFileSync(path.join(root, "content/blog", f), "utf8")))) routes["/blog"] = "blog.html";
-}
+routes["/blog"] = "blog.html";
 
 if (!fs.existsSync(path.join(app, "index.html"))) {
   console.log("FAIL  no build output. Run `npx next build` first.");
@@ -46,7 +43,9 @@ for (const [route, file] of Object.entries(routes)) {
   const lang = dom.querySelector("html")?.getAttribute("lang");
   lang === "en-IN" ? pass(`${tag} lang en-IN`) : fail(`${tag} lang is ${lang}`);
   const robots = dom.querySelector('meta[name="robots"]')?.getAttribute("content") ?? "";
-  isProd ? (/noindex/.test(robots) ? fail(`${tag} noindex in production`) : pass(`${tag} indexable`)) : (/noindex/.test(robots) ? pass(`${tag} noindex outside production`) : fail(`${tag} missing noindex outside production`));
+  const blogHeld = route === "/blog" && !fs.readdirSync(path.join(root, "content/blog")).some((f) => f.endsWith(".mdx") && !/^draft:\s*true/m.test(fs.readFileSync(path.join(root, "content/blog", f), "utf8")));
+  blogHeld ? (/noindex/.test(robots) ? pass(`${tag} noindex until a first article is published`) : fail(`${tag} should be noindex until an article is published`))
+  : isProd ? (/noindex/.test(robots) ? fail(`${tag} noindex in production`) : pass(`${tag} indexable`)) : (/noindex/.test(robots) ? pass(`${tag} noindex outside production`) : fail(`${tag} missing noindex outside production`));
   for (const p of ['meta[property="og:title"]', 'meta[property="og:image"]', 'meta[name="twitter:card"]', 'meta[name="description"]']) {
     dom.querySelector(p) ? null : fail(`${tag} missing ${p}`);
   }
