@@ -26,7 +26,7 @@ British English. No em dashes, en dashes or hyphens used as dashes. Sentence cas
 
 ## Blog
 
-Posts are MDX files in `content/blog/`. A post with `draft: true` is not built, not in the sitemap, not in llms.txt and not in the menu. The three launch posts are draft stubs with a full brief in the frontmatter (`brief:`). **Finish them with the seo-aeo-geo-blog-writer workflow**, which must supply current, linked sources for every market figure. Do not write market statistics from memory. Then set `draft: false`, add a 40 to 60 word `answer`, `keyTakeaways`, a `faq` list, and the dates.
+Posts are MDX files in `content/blog/`. Weeks 1 to 23 of the client calendar are written and published. To publish the next week: write the MDX file named after its slug in `content/blog-calendar.ts`, then move `blogPublishedThrough` in `content/site.ts` forward. The gates check each article. A post with `draft: true` is not built, not in the sitemap, not in llms.txt and not in the menu. The three launch posts are draft stubs with a full brief in the frontmatter (`brief:`). **Finish them with the seo-aeo-geo-blog-writer workflow**, which must supply current, linked sources for every market figure. Do not write market statistics from memory. Then set `draft: false`, add a 40 to 60 word `answer`, `keyTakeaways`, a `faq` list, and the dates.
 
 Previewing drafts: `SHOW_DRAFTS=true npm run dev` (ignored in production, drafts carry noindex).
 

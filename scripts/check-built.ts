@@ -19,6 +19,14 @@ const routes: Record<string, string> = {
   "/privacy": "privacy.html",
 };
 routes["/blog"] = "blog.html";
+{
+  const dir = path.join(root, "content", "blog");
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".mdx"))) {
+    if (/^draft:\s*true/m.test(fs.readFileSync(path.join(dir, f), "utf8"))) continue;
+    const slug = f.replace(/\.mdx$/, "");
+    routes[`/blog/${slug}`] = `blog/${slug}.html`;
+  }
+}
 
 if (!fs.existsSync(path.join(app, "index.html"))) {
   console.log("FAIL  no build output. Run `npx next build` first.");
@@ -123,6 +131,10 @@ for (const [route, file] of Object.entries(routes)) {
   ].join(" ");
   const dm = text.match(dashRe);
   dm ? fail(`${tag} dash in rendered text near "${text.slice(Math.max(0, (dm.index ?? 0) - 30), (dm.index ?? 0) + 30)}"`) : pass(`${tag} no dashes in rendered text`);
+
+  // Markdown must have been rendered: no raw table pipes in the page text
+  if (route.startsWith("/blog/") && /\|\s*-{3,}/.test(dom.querySelector("article")?.text ?? "")) fail(`${tag} raw Markdown table in the page`);
+  if (route.startsWith("/blog/") && !dom.querySelector("article h2")) fail(`${tag} article has no H2 headings`);
 
   // Core text is in the HTML (no client only rendering)
   const bodyText = dom.querySelector("main")?.text ?? "";

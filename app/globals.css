@@ -413,3 +413,17 @@ mark.confirm { background: #fff3b0; color: #3b2f00; padding: 0 3px; outline: 1px
 .post-title a { color: var(--navy); }
 [hidden] { display: none !important; }
 .crumbs li { display: flex; align-items: center; }
+
+/* Article tables and lists */
+.table-wrap { overflow-x: auto; margin: 24px 0; }
+.prose table { width: 100%; border-collapse: collapse; background: #fff; font-size: 15px; line-height: 22px; min-width: 520px; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 12px 14px; border: 1px solid var(--cloud); }
+.prose th { background: var(--sand); color: var(--navy); font-weight: 600; }
+.prose h2 { font-family: var(--font-head); font-weight: 700; font-size: 26px; line-height: 32px; letter-spacing: -0.02em; color: var(--navy); }
+.prose h3 { font-size: 19px; line-height: 26px; color: var(--navy); }
+.prose blockquote { border-left: 4px solid var(--marigold); padding-left: 20px; margin: 24px 0; color: var(--navy); }
+
+.crumbs ol { align-items: center; }
+.crumbs li:last-child { max-width: 100%; }
+.crumbs li[aria-current="page"] { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.takeaways { margin-bottom: 24px; }

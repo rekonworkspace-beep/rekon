@@ -110,5 +110,38 @@ const excludedTerms = [/\bcheap/i, /affordable/i, /day pass/i, /hot desk/i, /vir
 const mapBad = km.filter((k) => excludedTerms.some((r) => r.test(k.keyword)));
 mapBad.length ? mapBad.forEach((k) => fail(`excluded term mapped: ${k.keyword}`)) : pass("no excluded keyword is mapped");
 
+// 8. Published blog posts (MDX): length, banned words, dashes, not-offered context, sources
+{
+  const matter = (await import("gray-matter")).default;
+  const dir = path.join(root, "content", "blog");
+  const posts = fs.readdirSync(dir).filter((f) => f.endsWith(".mdx")).map((f) => ({ f, ...matter(fs.readFileSync(path.join(dir, f), "utf8")) })).filter((p) => p.data.draft !== true);
+  const wc = (t: string) => t.trim().split(/\s+/).filter(Boolean).length;
+  const cal = JSON.parse(fs.readFileSync("content/blog-calendar.ts", "utf8").replace(/^[\s\S]*?= (\[[\s\S]*?\n\]);[\s\S]*$/, "$1"));
+  for (const p of posts) {
+    const tag = `post ${p.f}`;
+    const slug = p.f.replace(/\.mdx$/, "");
+    const entry = cal.find((e: { slug: string }) => e.slug === slug);
+    if (!entry) fail(`${tag}: not in the blog calendar`); else if (entry.date !== p.data.datePublished) fail(`${tag}: date ${p.data.datePublished} differs from the calendar ${entry.date}`);
+    if (entry && entry.title !== p.data.title) fail(`${tag}: title differs from the calendar`);
+    const a = wc(p.data.answer ?? ""); a >= 40 && a <= 60 ? null : fail(`${tag}: answer is ${a} words (want 40 to 60)`);
+    (p.data.keyTakeaways ?? []).length >= 3 ? null : fail(`${tag}: needs at least 3 key takeaways`);
+    const body = wc(p.content); body >= 700 ? null : fail(`${tag}: body is ${body} words (want 700 or more)`);
+    for (const q of p.data.faq ?? []) { const n = wc(q.answer); n >= 40 && n <= 70 ? null : fail(`${tag}: FAQ "${q.question}" is ${n} words (want 40 to 70)`); }
+    if ((p.data.faq ?? []).length < 3) fail(`${tag}: needs at least 3 FAQs`);
+    if ("author" in p.data) fail(`${tag}: names an author`);
+    const text = [p.data.title, p.data.description, p.data.answer, ...(p.data.keyTakeaways ?? []), ...(p.data.faq ?? []).flatMap((q: { question: string; answer: string }) => [q.question, q.answer]), p.content].join("\n");
+    if (/[\u2014\u2013]/.test(text) || /[A-Za-z]{2,} - [A-Za-z]{2,}/.test(text)) fail(`${tag}: dash in copy`);
+    for (const re of banned) if (re.test(text)) fail(`${tag}: banned or excluded word ${re}`);
+    for (const m of text.matchAll(notOffered)) { const ctx = text.slice(Math.max(0, (m.index ?? 0) - 160), m.index); if (!neg.test(ctx)) fail(`${tag}: "${m[0]}" outside a negative statement`); }
+    if (/\{\{CONFIRM/.test(text)) fail(`${tag}: unconfirmed placeholder`);
+    const live = new Set(posts.map((x) => x.f.replace(/\.mdx$/, "")));
+    for (const m of (JSON.stringify(p.data.related ?? []) + p.content).matchAll(/\/blog\/([a-z0-9-]+)/g)) if (m[1] !== "rss" && !live.has(m[1])) fail(`${tag}: links to an unpublished article /blog/${m[1]}`);
+    if (/\b(?:best|number one|world class)\b/i.test(text)) fail(`${tag}: superlative`);
+    if (/₹\s?[\d,]+/.test(p.content.replace(/₹5,500/g, ""))) fail(`${tag}: price figure other than the fact sheet price`);
+    if (/\b\d+(?:\.\d+)?\s?(?:%|per cent|percent)/i.test(text)) fail(`${tag}: percentage statistic`);
+  }
+  pass(`${posts.length} published blog posts checked (length, takeaways, FAQs, banned words, dashes, no author, no unsourced figures)`);
+}
+
 console.log(`\n${failures} failure(s)`);
 if (failures) process.exit(1);

@@ -30,10 +30,10 @@ function keyPages(): string {
 `;
 }
 
-function insights(): string {
+function insights(summaries = true): string {
   const posts = publishedPosts();
   if (!posts.length) return "";
-  return `\n## Insights\n${posts.map((p) => `- [${p.title}](${site.url}/blog/${p.slug}): ${p.description}`).join("\n")}\n`;
+  return `\n## Blogs\n${posts.map((p) => `- [${p.title}](${site.url}/blog/${p.slug})${summaries ? `: ${p.description}` : ""}`).join("\n")}\n`;
 }
 
 function optional(): string {
@@ -63,5 +63,5 @@ ${table}
 ${section("About Rekon Workspace", faq.filter((f) => f.pages.includes("home")))}
 ${section("Pricing", faq.filter((f) => f.pages.includes("pricing")))}
 ${section("Office space in HSR Layout", faq.filter((f) => f.pages.includes("office-space-hsr-layout")))}
-${keyPages()}${insights()}${optional()}`;
+${keyPages()}${insights(false)}${optional()}`;
 }

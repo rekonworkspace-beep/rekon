@@ -25,7 +25,7 @@ const supportLink = (to: string) =>
 export default function BlogIndex() {
   const entries = blogCalendar.filter((e) => e.date <= site.blogPublishedThrough);
   const topics = Array.from(new Set(entries.map((e) => e.topic)));
-  const live = new Set(publishedPosts().map((p) => p.slug));
+  const live = new Map(publishedPosts().map((p) => [p.slug, p]));
   const months: { key: string; label: string; items: typeof blogCalendar }[] = [];
   for (const e of entries) {
     const [y, m] = e.date.split("-").map(Number);
@@ -51,15 +51,16 @@ export default function BlogIndex() {
               <ol className="post-list">
                 {m.items.map((e) => {
                   const rel = supportLink(e.supports);
-                  const isLive = live.has(e.slug);
+                  const post = live.get(e.slug);
+                  const isLive = !!post;
                   return (
                     <li key={e.slug} data-blog-entry data-topic={e.topic}>
                       <p className="meta-line">
-                        <time dateTime={e.date}>{formatDateLong(e.date)}</time> · {e.topic}
+                        <time dateTime={e.date}>{formatDateLong(e.date)}</time> · {e.topic}{post ? ` · ${post.readingMinutes} min read` : ""}
                       </p>
                       <h3 className="h3 post-title">{isLive ? <Link href={`/blog/${e.slug}`}>{e.title}</Link> : e.title}</h3>
                       <p className="meta-line">
-                        {isLive ? "Read the article. " : "Article in preparation. "}
+                        {isLive ? "" : "Article in preparation. "}
                         Related: <Link href={rel.href}>{rel.label}</Link>
                       </p>
                     </li>

@@ -16,6 +16,7 @@ export type Post = {
   faq: { question: string; answer: string }[];
   brief?: Record<string, unknown>;
   body: string;
+  readingMinutes: number;
 };
 
 const dir = path.join(process.cwd(), "content", "blog");
@@ -43,6 +44,7 @@ export function getAllPosts(): Post[] {
         faq: data.faq ?? [],
         brief: data.brief,
         body: content,
+        readingMinutes: Math.max(1, Math.round(content.split(/\s+/).filter(Boolean).length / 220)),
       } satisfies Post;
     })
     .filter((p) => showDrafts || !p.draft)

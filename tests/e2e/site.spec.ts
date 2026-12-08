@@ -95,6 +95,12 @@ test("WhatsApp click records a beacon with no personal data", async ({ page }) =
   expect(r.name).toBe("");
 });
 
+test("article tables render as real tables", async ({ page }) => {
+  await page.goto("/blog/managed-office-coworking-or-lease");
+  await expect(page.locator("article table").first()).toBeVisible();
+  expect(await page.locator("article").innerText()).not.toContain("| Row |");
+});
+
 test("FAQ: first item open, others closed, answers present without JavaScript", async ({ browser }) => {
   const ctx = await browser.newContext({ javaScriptEnabled: false });
   const page = await ctx.newPage();
@@ -141,6 +147,15 @@ test("blogs page lists only topics up to 7 December 2026, names no author and fi
   const text = await page.locator("main").innerText();
   expect(text).not.toMatch(/\bBy\b|author/i);
   expect(text).not.toContain("2026-12-14");
+  await expect(page.locator("[data-blog-entry] h3 a")).toHaveCount(23);
+  await page.locator("[data-blog-entry] h3 a").first().click();
+  await expect(page).toHaveURL(/\/blog\/choose-managed-office-space-50-200-seats$/);
+  await expect(page.locator("h1")).toHaveText(/How to choose managed office space/);
+  await expect(page.locator(".answer-box")).toBeVisible();
+  await expect(page.locator(".faq-list details")).toHaveCount(3);
+  await expect(page.getByRole("link", { name: "Book a tour" }).last()).toBeVisible();
+  expect(await page.locator("article").innerText()).not.toMatch(/\bBy\b/);
+  await page.goBack();
   await page.getByRole("button", { name: "Costs and pricing" }).click();
   await expect(page.locator("[data-blog-entry]:not([hidden])")).toHaveCount(4);
   await page.getByRole("button", { name: "All" }).click();
@@ -158,7 +173,7 @@ for (const w of [320, 375, 768, 1024, 1440]) {
   });
 }
 
-for (const p of ["/", "/office-space-hsr-layout", "/pricing", "/privacy", "/blog"]) {
+for (const p of ["/", "/office-space-hsr-layout", "/pricing", "/privacy", "/blog", "/blog/choose-managed-office-space-50-200-seats", "/blog/office-space-cost-50-seats-bangalore"]) {
   test(`axe: no serious or critical issues on ${p}`, async ({ page }) => {
     await page.goto(p);
     const res = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
