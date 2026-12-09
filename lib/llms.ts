@@ -12,7 +12,7 @@ function head(): string {
 
 > ${site.name} (also written ${site.alternateName}) is a managed, ready to move in office space and coworking in HSR Layout, Bengaluru, for teams of ${site.minSeats} seats and above. Prices start from ${facts.price.fromText} per seat per month, with a tailored quote for larger teams.
 
-${site.name} runs the space for the whole team: internet, meeting rooms, housekeeping and a front desk and support team. It does not offer day passes, hot desks or virtual offices. Teams visit by booking a tour or a team trial day.
+${site.name} runs the space for the whole team: internet, meeting rooms, housekeeping and a front desk and support team. It does not offer day passes, hot desks or virtual offices. Teams visit by booking a tour.
 
 Address: ${pt(facts.address)}
 Area: ${facts.addressDetail}

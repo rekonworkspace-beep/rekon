@@ -9,7 +9,7 @@ type Props = {
   id?: string;
   label?: string;
   heading: string;
-  reviewed: string;
+  reviewed?: string;
   headingId?: string;
   level?: 2;
 };
@@ -35,7 +35,7 @@ export function FaqSection({ items, id = "faq", label = "Questions", heading, re
             ))}
           </div>
           <div className="faq-meta">
-            <p className="caption">Last reviewed: {formatDateLong(reviewed)}</p>
+            {reviewed && <p className="caption">Last reviewed: {formatDateLong(reviewed)}</p>}
             <p>
               Still have a question?{" "}
               <a href={whatsappLink(whatsappMessages.faq)} target="_blank" rel="noopener noreferrer" data-track="whatsapp_click" data-location="faq">Message us on WhatsApp.</a>

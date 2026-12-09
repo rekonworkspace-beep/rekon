@@ -51,7 +51,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           <Breadcrumbs trail={[{ name: "Blogs", path: "/blog" }, { name: post.title }]} />
           <h1 className="h1" style={{ paddingTop: 24 }}>{post.title}</h1>
           <p className="meta-line" style={{ paddingTop: 8 }}>
-            Published {formatDateLong(post.datePublished)} · Updated {formatDateLong(post.dateUpdated)}
+            Published {formatDateLong(post.datePublished)}
           </p>
           <div className="answer-box" style={{ marginTop: 24 }}><p className="lead">{post.answer}</p></div>
           {post.keyTakeaways.length > 0 && (
@@ -80,7 +80,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           </div>
         </div></div>
       </article>
-      {faqItems.length > 0 && <FaqSection items={faqItems} id="post-faq" heading="Questions on this topic" reviewed={post.dateUpdated} />}
+      {faqItems.length > 0 && <FaqSection items={faqItems} id="post-faq" heading="Questions on this topic" />}
     </>
   );
 }

@@ -14,7 +14,7 @@ export const hsr = {
     { th: "What is included", td: `${facts.included}. ${facts.includedConfirm}` },
     { th: "Agreement length", td: `${facts.agreement} ${facts.agreementConfirm}` },
     { th: "Not offered", td: facts.notOffered },
-    { th: "How to visit", td: `${facts.visit}. ${facts.trialConfirm}` },
+    { th: "How to visit", td: facts.visit },
     { th: "Reply time", td: `${facts.replyPromise}. ${facts.replyConfirm}` },
   ],
   sections: [

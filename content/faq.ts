@@ -61,7 +61,7 @@ export const faq: FaqItem[] = [
   {
     slug: "visit-before-you-decide",
     question: "Can we visit before we decide?",
-    answer: `Yes. Book a tour and we will show you the floor, the meeting rooms and the team area. A person replies the same day with tour times. If you want to be sure, bring the whole team for a trial day and see how everyone works in the space.`,
+    answer: `Yes. Book a tour and we will show you the floor, the meeting rooms and the team area. A person replies the same day with tour times. Visit with the people who will use the space, at a working hour, so you can judge the noise, the light and the meeting rooms for yourselves.`,
     confirm: [],
     pages: ["home"],
   },

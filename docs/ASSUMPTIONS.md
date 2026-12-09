@@ -77,3 +77,5 @@ Every default taken where the brief or the source files left a gap or a conflict
 52. **Markdown tables** in articles are enabled with `remark-gfm` and scroll sideways on narrow screens.
 53. **Article links** to other articles are checked by the gates: a link to an unpublished article fails the build.
 54. **Team trial banner removed** from the plans section on the site owner's instruction, together with its copy, styling and `team_trial_click` event. The trial day is still mentioned in the FAQ, the "at a glance" table and the articles.
+55. **Trial day mentions removed** from the FAQ ("Can we visit before we decide?"), the "How to visit" row of the at a glance table, llms.txt and the Rekon paragraph of every article. The one article whose topic is a trial day (week 22, in the client's calendar) still discusses trial days as general advice, with no Rekon offer in it. Retitle or unpublish it if the client wants the subject gone entirely.
+56. **Updated dates removed** from the article pages and the article structured data. Only the published date is shown. `dateUpdated` stays in each article's front matter and drives the sitemap lastmod.

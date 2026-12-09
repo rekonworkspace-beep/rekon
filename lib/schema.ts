@@ -159,7 +159,6 @@ export function blogPosting(post: Post): Node {
     mainEntityOfPage: { "@id": ids.page(path) },
     publisher: { "@id": ids.org },
     datePublished: post.datePublished,
-    dateModified: post.dateUpdated,
     image: abs("/og/rekon-og.png"),
     inLanguage: "en-IN",
   };
