@@ -30,13 +30,6 @@ export function Plans() {
             </article>
           ))}
         </div>
-        <div className="trial s-mist">
-          <div>
-            <p className="label">{home.plans.trial.eyebrow}</p>
-            <p className="h2" style={{ paddingTop: 8 }}>{home.plans.trial.heading}</p>
-          </div>
-          <a className="btn btn-navy" href="#contact" data-track="team_trial_click" data-location="plans_banner">{home.plans.trial.cta}</a>
-        </div>
       </div>
     </section>
   );

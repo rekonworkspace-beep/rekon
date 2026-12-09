@@ -32,11 +32,6 @@ export const home = {
   plans: {
     eyebrow: "Plans",
     heading: "Find the right space for your team.",
-    trial: {
-      eyebrow: "Team trial",
-      heading: "Not sure yet? Bring the whole team for a day.",
-      cta: "Book a team trial",
-    },
   },
 
   faq: {

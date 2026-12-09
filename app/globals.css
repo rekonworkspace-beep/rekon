@@ -237,10 +237,6 @@ mark.confirm { background: #fff3b0; color: #3b2f00; padding: 0 3px; outline: 1px
 .plan .plan-note { font: 400 14px/22px var(--font-body); }
 .plan .btn { margin-top: auto; align-self: flex-start; }
 .plan .grow { flex: 1; }
-.trial {
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; margin-top: 32px;
-  padding: 32px 36px; border-radius: 4px;
-}
 
 /* FAQ, matches the reference screenshot */
 .faq { padding-block: 56px; }
@@ -375,8 +371,7 @@ mark.confirm { background: #fff3b0; color: #3b2f00; padding: 0 3px; outline: 1px
   .feat-grid { gap: 32px; }
   .ig-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .plan { padding-top: 36px; padding-bottom: 32px; }
-  .trial { padding: 24px 20px; }
-  .cta-band { padding: 28px 20px; }
+    .cta-band { padding: 28px 20px; }
   .sec { padding-bottom: 24px; }
   .why-grid { gap: 32px; }
   .hero-actions { gap: 8px 20px; }

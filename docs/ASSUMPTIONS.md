@@ -76,3 +76,4 @@ Every default taken where the brief or the source files left a gap or a conflict
 51. **Indexing of /blog** is now on in production, because published articles exist. In preview and development it stays noindex with the rest of the site.
 52. **Markdown tables** in articles are enabled with `remark-gfm` and scroll sideways on narrow screens.
 53. **Article links** to other articles are checked by the gates: a link to an unpublished article fails the build.
+54. **Team trial banner removed** from the plans section on the site owner's instruction, together with its copy, styling and `team_trial_click` event. The trial day is still mentioned in the FAQ, the "at a glance" table and the articles.

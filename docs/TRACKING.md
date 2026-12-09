@@ -16,7 +16,6 @@ GA4 loads through `NEXT_PUBLIC_GA_ID`, lazily (`strategy="lazyOnload"`), so it n
 | `phone_click` | The phone link is clicked | `location` |
 | `email_click` | The email link is clicked | `location` |
 | `tour_cta_click` | A "Book a tour" button is clicked | `location` |
-| `team_trial_click` | A "Book a team trial" button is clicked | `location` |
 | `faq_open` | A FAQ item is opened | `slug` |
 | `video_play` | The hero video starts | `trigger` (auto or button) |
 | `outbound_instagram_click` | The Instagram icon is clicked | `location` |
