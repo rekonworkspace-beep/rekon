@@ -1,4 +1,5 @@
-"""Rebuilds content/blog-calendar.ts from the blog calendar workbook (public columns only).
+"""WARNING: content/blog-calendar.ts was edited by hand on 21 December 2026 (weeks 22 to 26). Re-running this script would overwrite those edits.
+Rebuilds content/blog-calendar.ts from the blog calendar workbook (public columns only).
 Run: python3 -I scripts/build-blog-calendar.py
 Internal columns (keywords, searches, facts to source, status) are deliberately not published."""
 import openpyxl, re, json

@@ -29,7 +29,7 @@ export const site = {
   showFounder: process.env.NEXT_PUBLIC_SHOW_FOUNDER === "true",
 
   /** Blog topics dated after this day stay hidden. Move it forward to release the next weeks. */
-  blogPublishedThrough: "2026-12-07",
+  blogPublishedThrough: "2026-12-28",
 
   /** Keep in sync with the dates the content was actually reviewed. */
   reviewed: { faq: "2026-12-01", pricing: "2026-12-01", landing: "2026-12-01", privacy: "2026-12-01" },

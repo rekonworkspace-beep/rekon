@@ -136,18 +136,17 @@ test("mobile menu: opens, traps focus, closes with Escape", async ({ page }) => 
   await expect(toggle).toBeFocused();
 });
 
-test("blogs page lists only topics up to 7 December 2026, names no author and filters by topic", async ({ page }) => {
+test("blogs page lists only topics up to 28 December 2026, names no author and filters by topic", async ({ page }) => {
   await page.goto("/");
   await page.locator(".nav").getByRole("link", { name: "Blogs" }).click();
   await expect(page).toHaveURL(/\/blog$/);
   const entries = page.locator("[data-blog-entry]");
-  await expect(entries).toHaveCount(23);
+  await expect(entries).toHaveCount(26);
   await expect(entries.first().locator("time")).toHaveAttribute("datetime", "2026-07-06");
-  await expect(entries.last().locator("time")).toHaveAttribute("datetime", "2026-12-07");
+  await expect(entries.last().locator("time")).toHaveAttribute("datetime", "2026-12-28");
   const text = await page.locator("main").innerText();
   expect(text).not.toMatch(/\bBy\b|author/i);
-  expect(text).not.toContain("2026-12-14");
-  await expect(page.locator("[data-blog-entry] h3 a")).toHaveCount(23);
+  await expect(page.locator("[data-blog-entry] h3 a")).toHaveCount(26);
   await page.locator("[data-blog-entry] h3 a").first().click();
   await expect(page).toHaveURL(/\/blog\/choose-managed-office-space-50-200-seats$/);
   await expect(page.locator("h1")).toHaveText(/How to choose managed office space/);
@@ -159,7 +158,7 @@ test("blogs page lists only topics up to 7 December 2026, names no author and fi
   await page.getByRole("button", { name: "Costs and pricing" }).click();
   await expect(page.locator("[data-blog-entry]:not([hidden])")).toHaveCount(4);
   await page.getByRole("button", { name: "All" }).click();
-  await expect(page.locator("[data-blog-entry]:not([hidden])")).toHaveCount(23);
+  await expect(page.locator("[data-blog-entry]:not([hidden])")).toHaveCount(26);
 });
 
 for (const w of [320, 375, 768, 1024, 1440]) {
