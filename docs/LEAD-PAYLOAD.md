@@ -20,7 +20,7 @@
   "timestamp": "2026-12-01T09:14:22.000Z",
   "timestampIST": "2026-12-01T14:44:22.000+05:30",
   "source": "plan_finder",
-  "pageUrl": "https://rekonworkspace.com/?utm_source=google&utm_medium=cpc&utm_campaign=hsr",
+  "pageUrl": "https://www.rekonworkspace.in/?utm_source=google&utm_medium=cpc&utm_campaign=hsr",
   "name": "",
   "whatsapp": "+919876543210",
   "teamSize": "50 to 100 seats",

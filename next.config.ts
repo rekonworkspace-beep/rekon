@@ -1,8 +1,11 @@
 import type { NextConfig } from "next";
 
 const isProd = process.env.SITE_ENV === "production";
-const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rekonworkspace.com").replace(/\/$/, "");
-const apex = new URL(siteUrl).hostname.replace(/^www\./, "");
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.rekonworkspace.in").replace(/\/$/, "");
+const siteHost = new URL(siteUrl).hostname;
+const apex = siteHost.replace(/^www\./, "");
+// The other form of the host (www or bare) redirects permanently to the canonical one.
+const altHost = siteHost.startsWith("www.") ? apex : `www.${apex}`;
 
 const csp = [
   "default-src 'self'",
@@ -26,8 +29,8 @@ const config: NextConfig = {
   images: { formats: ["image/avif", "image/webp"] },
   async redirects() {
     return [
-      // www to apex. http to https is enforced by the host (Vercel) and by HSTS.
-      { source: "/:path*", has: [{ type: "host", value: `www.${apex}` }], destination: `${siteUrl}/:path*`, permanent: true },
+      // Bare to www (or the reverse, if the canonical host changes). http to https is enforced by Vercel and HSTS.
+      { source: "/:path*", has: [{ type: "host", value: altHost }], destination: `${siteUrl}/:path*`, permanent: true },
     ];
   },
   async headers() {

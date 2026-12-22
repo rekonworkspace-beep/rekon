@@ -14,7 +14,7 @@ export const site = {
   tagline: "One team. One roof.",
   supportingLine: "Room for the whole team.",
   locale: "en-IN",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://rekonworkspace.com").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.rekonworkspace.in").replace(/\/$/, ""),
 
   /** Open item A. Minimum team size, read by copy, schema, meta, llms.txt and the plan finder. */
   minSeats: 50,

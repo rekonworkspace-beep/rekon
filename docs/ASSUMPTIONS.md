@@ -13,7 +13,7 @@ Every default taken where the brief or the source files left a gap or a conflict
 | E | Private suite card | Built from data, `visible: false`. | `content/plans.ts` |
 | F | Capacity placeholders | Removed. `totalSeats` is optional in config and shown only when set. | `content/site.ts` |
 | G | Hero headline | "One team. One roof." stays the H1. Keywords sit in the eyebrow, lead paragraph, title, description and H2s. | `content/pages/home.ts` |
-| H | Domain, email, phone, coordinates, hours, GBP and social URLs | Environment variables or confirm tokens. Working host `https://rekonworkspace.com`. | `.env.example` |
+| H | Domain, email, phone, coordinates, hours, GBP and social URLs | Environment variables or confirm tokens. Working host now `https://www.rekonworkspace.in`. | `.env.example` |
 
 ## Further judgement calls
 
@@ -83,3 +83,5 @@ Every default taken where the brief or the source files left a gap or a conflict
 58. **Four new articles** for the weeks of 7, 14, 21 and 28 December 2026, built from the Google Business Profile searches: office space for rent in HSR Layout (7 Dec), finding Rekon Workspace by address and landmarks (14 Dec, from branded address searches), coworking near you (21 Dec) and a first week plan for a ready to move in office (28 Dec). They replace the calendar's original weeks 23 to 26 topics. "Cheap office space near me" was not used because "cheap" is on the Keyword Plan's exclusion list.
 59. **Publishing cut off moved** to 28 December 2026 (`blogPublishedThrough`), so 26 of 52 topics show. The 28 December article is dated a week after it was written, on the site owner's instruction.
 60. **Landmarks in the "How to find Rekon Workspace" article** (UIDAI Aadhaar Seva Kendra, 12th and 13th Main Road, the 14th Cross Road, an Empire Restaurant, Agara Lake Trail) come from the illustrated map the site owner supplied. They are described as a guide only. Please confirm them on the ground.
+61. **Domain.** The site is hosted at `https://www.rekonworkspace.in` (Vercel project `rekon-workspace-web`). The bare `rekonworkspace.in` redirects to it with a permanent redirect. The domain is registered outside Vercel, so its DNS records are set at the registrar. The site address default in `content/site.ts` and `next.config.ts` is now this domain (the brief's working host `rekonworkspace.com` is not used). Canonical links, sitemap, structured data and social tags follow it.
+62. **Search engines stay blocked.** The site still runs with `SITE_ENV=preview` (noindex, robots.txt disallow all), because open client facts remain (business phone, WhatsApp number, company email, GST wording, inclusions and others). Switching to `SITE_ENV=production` is the launch step and must follow `npm run preflight` printing "Clean".

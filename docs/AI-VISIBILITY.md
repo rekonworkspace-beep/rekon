@@ -29,7 +29,7 @@ Generated from one array in `lib/robots.ts`.
 In the Vercel dashboard, open Firewall and check the managed bot protection and AI bot rules. Leave them on **log** or **allow** for the crawlers above. Then run, against the live site:
 
 ```bash
-BASE_URL=https://rekonworkspace.com npm run crawlers
+BASE_URL=https://www.rekonworkspace.in npm run crawlers
 ```
 
 It requests the home page, the FAQ text, the landing pages and llms.txt with each crawler's user agent and fails unless it gets a 200 with the full text.

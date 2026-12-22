@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Requests the home page, the FAQ content and llms.txt with each crawler user agent and asserts
-# a 200 response with the full text in the body. Usage: BASE_URL=https://rekonworkspace.com npm run crawlers
+# a 200 response with the full text in the body. Usage: BASE_URL=https://www.rekonworkspace.in npm run crawlers
 # Also run it against a deployment protected by a firewall or bot rule to confirm nothing blocks these agents.
 set -u
 BASE_URL="${BASE_URL:-http://127.0.0.1:3000}"
